@@ -1,0 +1,1173 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="SHU 플랜">
+<meta name="theme-color" content="#0f0f14">
+<link rel="manifest" href="data:application/manifest+json;base64,ewogICJuYW1lIjogIlNIVSA5MOydvCDrp4jsiqTthLAg7ZSM656cIiwKICAic2hvcnRfbmFtZSI6ICJTSFUg7ZSM656cIiwKICAiZGVzY3JpcHRpb24iOiAi7KCE7JeF7Yis7J6Q7J6QwrfqsbTstpXtiKzsnpDCt0FJIOyXkOydtOyghO2KuCA5MOydvCDsmYTshLEg7ZSM656cIiwKICAic3RhcnRfdXJsIjogIi4iLAogICJkaXNwbGF5IjogInN0YW5kYWxvbmUiLAogICJvcmllbnRhdGlvbiI6ICJwb3J0cmFpdCIsCiAgImJhY2tncm91bmRfY29sb3IiOiAiIzBmMGYxNCIsCiAgInRoZW1lX2NvbG9yIjogIiMwZjBmMTQiLAogICJpY29ucyI6IFsKICAgIHsic3JjIjogImRhdGE6aW1hZ2UvcG5nO2Jhc2U2NCxpVkJPUncwS0dnb0FBQUFOU1VoRVVnQUFBTUFBQUFEQUNBWUFBQUJTM0d3SEFBQUwrMGxFUVZSNG5PMmRlNHhkUlIzSFAyMTN1YkJRcXp3a0ZBUVYwa2hFcWdXcG9FR05Fb25hS0dyVVAwQVI0aVBHK0VyUXhGZGlOUDRCUWY4emlrWWdWQkkxUGhNbEdnMmdFZVFoOGdnQ1ZVQVFDeXBGQ2ErdXBkUS9mdWZDM2J2MzdwNjdkODdNYjJhK24rU2szZDI3YzJabmZwK1pPZWZNekZtMWJ0MkJleENpVWxhbnpvQVFLWkVBb21va2dLZ2FDU0NxUmdLSXFwRUFvbW9rZ0tnYUNTQ3FSZ0tJcXBFQW9tb2tnS2dhQ1NDcVJnS0lxcEVBb21va2dLZ2FDU0NxUmdLSXFwRUFvbW9rZ0tnYUNTQ3FSZ0tJcXBFQW9tb2tnS2lhbWRRWjZKcGVieTUxRnJKbmZ2N3gxRm5vak9JRVVNQ0haN2hNU3hLaUNBRVU5SEVaTE8vY1pjaGFBQVYrZXZwMWtLc0lXUXFnd1BkSHJpSmtKWUFDM3orNWlaQ0ZBQXI4L01oRkJQZlBBUlQ4ZWVPOS9sejNBTjRMVHl6bW5BOXN1MmI0ZStkZHNHR3oxNTdBWlEvUTY4MHArRE5rVlBEM3YrKzFUdDBKNExHUXhQS01DLzdobjN1clgxY0NlQ3NjMFk3bGduLzRjNTdxMlkwQW5ncEZ0S2R0OEE5LzNrdDl1eERBUzJHSXVIaW9kOWQzZ1VxaGQ4bnBSNnowZCtmUDJIcFB5THlJaFNRWHdFTXJFSXBwQW4zU05Fc1JvOWViUy9xd0xLa0FKUVIvRjBFLzZYbHpseUdsQkt0U3ZTZzc1K0JQRmZSdFNDSERKQmZDNTEyd1lmTzRuNldRUUFLMHhIUFFqeU9tREcwa1dDcjRvU0lCY2dyK0hBTi9tRmdpTENYQmNzSGZKN1lFRW1BTUpRVCtNREZFR0RjWHFPM3ZGeStBOStBdk1mQ0g4WDdSSEZNQ0NkQlFRK0FQNDFXRW1BSkVmUktzNFBlRjE3ODdacHhFN1FHOENlQTFBRkxnclRlSTFRdEU2d0VVL0w3eFZoNng0c1hGWkxqWWVLdHNMOVJZTHRHR1FCNTZnQm9yZUtWNEdCTEZHQVpGNlFFVS9QbmhvYnhpeEUwVlF5QVBsWmtqTlpSYjhRTFVVSWxkVW5yNUZTMUE2WlVYaTVMTHNYTUJVbzMvUzY2MEZDUmI5OUJ4L0JUWkF5ajR1NkhFY2kxT2dCSXJ5Uk9sbFc5UkFwUldPVjRwcVp5TEVrQ0lTU2xHZ0pKYXBSd29wYnlMRUtDVXlzaU5Fc285ZXdGS3FJU2N5YjM4c3hkQWlHbklXb0RjVzU5U3lMa2VzaFVnNTBJdmtWenJJMXNCaEFoQjV3dGl1cGpMNGJ5MW1RR09BVFkweCtIQVFjQ0J3RnFnQit6VmZIWm5jend4OE85RHdBUEEvYzNSLy84OXdIeXNQMktsZExHUXBzdUZNY2wzaHk2RTljQ2JnZGNBbTRCOVd2N2VmczNSaHQyWUJIY01ITGNEZndPZWFwOVZNVWgyUFlDajFuODFjQXB3Tm5BQ3NDcFJQaDREL2doYzF4dzNZajFKTWtMM0F1b0IvUEZhNFBQQWtha3pBdXdMbk53Y0FFOEN0d0JmQjM2VktsTzVrTlZGc0lQV2YzL2dXOEJGK0FqK1Vjd0FMd09PVFpVQkIvWFVHdlVBN2RtRXRhcUhwTTZJQ0VjMlBVRGlWdVZrNEZJVS9LM0pwUmRRRDdBOG00SHZBTE9wTXlMQ2swMFBrSWpEZ0crZzRDK1dMQVJJMUoydUFzN0hMbnpGQ3NoaEdKU0ZBSWw0Si9DSzFKa1EzU0lCUmpNRGZEeDFKa1QzdUJjZ1VUZjZObXg2ZzVnUzc4TWczUVVhelRzQ3AvY2djQlUyWmVGZTRPL0FmM2htTWh6QTNzQWNObW51SU93Qy9JWEFVZGprdWdNRDUwa2dBVVp4TURhM0p3UlhZM2VScm1qeDJVZWI0MTlqZnI0ZTJBaWMxQnhIQmNoZjliZ1dJRkgzZVNMVFQyeDdFdmd5Y09IMDJYbWE3YzF4V2ZQMWVtd3kzaWxZbnQzV1plK1MwNC93OEw2QlViZ3R0SVFjSHlDTjh3Z2IvS1BZRGx6Y0hBY0FXNERUZ0pkMmZONmlrQUNMT1hySzM3OGIrR2FJakV6QURteUMza1ZZL2svSGhsTmlHU1RBWXA0MzVlLy9CSWo2N3VVaGJnTSttL0Q4V2VIK05taGsxZ0RQblRLTk8wTmtSTVJCQWl4a0g2YS9BSDQ0UkVaRUhOd0trT2dPME40QjBwaTJCeWtTcncvRTNBcVFpQkJqOTFjSFNFTkVRZ0lzWk9meUgxbVdOd0V2Q1pDT2lJQUVXTWhqVEwvM3pocnNHY0F4MDJkSGRJMEVXTXoyQUdrY0JQd1UrQ0xUMzFZVkhTSUJGck10VURvendKbkFiNEh2QXUvQkpyZ0pSK2hCMkdKdUJONFFNTDNWd0t1YTQwdllOb2ZYQTM5cXpuVXJZYTQ5eEFxUUFJdTVBdmgwaCtrZmdzM2IyZEo4L1NUd0YrQ21nZU9PNXZ1aVl5VEFZdjZNN2NFWjY3NzFERFovNTJqZzNjMzM1b0diZ1J1dzN1SXFOTGVuRTNRTk1KcXRpYy9mQTE0T2ZCRGJpZTRtNEVmQWg0SG5wOHRXZVVpQTBWeUtiVlB1aFJuZ09HeG9kaVh3Qyt5aWVtM0tUSldBQkJqTm84QlhVMmRpQ1Y2TVhWQmZDM3dPVzhVbVZvQUVHTTlXNEhlcE03RU1jOEQ3c1Z1dG42RDlld2xFZ3dRWXp4N2dZOWdMS0x5ek43YU55MlZvUmRoRVNJQ2wyUUdjQWR5WE9pTXRlUUh3UTJ4VEw5RUN0d0k0V2tSOUw3WlAwTTJwTTlLU0dXeE44bG1wTXpLSW8vcGNnRnNCblBGUFRJSnZrOC83dUw0QXZERjFKcndqQWRxekM3dno4bFpzR29OM1ZnSG5Bb2Vtem9obkpNRGszSVJKY0RhMjA1dG4xbUk5Z1JpREJGZzV2OGFHUlZ1dzJaNy9UWnFiOFp5SzdneU5SUUpNejgzQVo3QU50ZDRMWElLL3UwYnZTNTBCcjdoL1Q3RFh4ZFF0T0JUYlkvVDQ1dGhBdWdabkh1c0Z1bnZoN2xJbm4vSU9rTjRUbkNmL0FIN2NIR0RqOFUyWURNZGhBYmx2cEx6MHNQVUllbS93RUJJZ0hvOWdFOW11Ykw1ZUE3d0k2eVZlaWUzNDNLVVFKeUFCRnVGK0NBUlpENE1tWVJacnBVL0Q3dCtIZmpIZkg0QjNCVTV6V1VJOEFPdHlDS1NMWUQvc0FpNEhQb3B0ZDM0eFlSKzZIUjR3cldLUUFENzVOM2IvL2t6Z2Y0SFNQQmdiZG9rQnNoREE2enlTQ0Z4SnVKMmUxeEI1dW5RTzlaYUZBSlh6QThKdDFSSmk3OU9pa0FEKzJRUDhNbUJhWW9Cc0JNaWhPKzJRVU84Y2lMYi9VQzcxbFkwQWxmTllvSFNlQ0pST01XUWxRS1JXNVN6Z2s4QzZDT2RxUzRoRjd3OFNhUzFETHEwL1pDWkFKTlpoYTRHdkFzN0J4d3VxTndWSXc5c0VQUmRrSjBERTFtVS80Q1BZRTlTdmtXNjc4d01JczdJclNybmwxUHBEaGdJa1lCYWI5Lzl6NEdmWUl2bFl3NlBWbUh3aGJsL2VHQ0NONHNoU2dJU3R6RWJzRGZEWFkrOENQZzE0VmtmbldvdXRRUTcxeXFVYkFxVXpsdHhhZjlCczBKV3lGN2JTNmxSc0YrZnJzR3VHYTdEMXd0Tk1YNWpETnNuOUVPRjJmTnNCM0JJb3JhTElWb0Q1TTdiZTQyU1c2QXcyZWUzRTV1dGR3Rit4RjFiZmpxMEx1Qjk0QUZ1UThnUW1TQThMOW5YWWZqNUhZVk9pVDJ4K0ZwTExnTjJCMDF4QWpxMC9aQ3dBdUpKZ2tGbWUyZTdjQzkvdk12RmNneDh5dlFZUUUzRTF0cE9GR0VIMkF1VGMra1JnRDNCK2x5Zkl2Znl6RndEeXI0UU8rUjUyZ2Q0SkpaUjdFUUpBR1pVUm1MdXdXN2FkVUVwNUZ5T0FXTUREMk01MWo2VE9pSGVLRXFDVVZtbEtkbUNMMysvcTZnUWxsWE5SQWtCWmxiTUNiZ1BlM3Z6YkNhV1ZiM0VDd05TVmRBSDJ1cUhMeWVkZHZidUJDNEczQUhkM2RaTFNnaDhpN0FzRVlmWUdXdEY1cDM5STloemdkY0RyZ1pPSnQ1UGJKRndPZklWdzY0WkhraXI0dTl3VENBb1hBSUp1cWpXTHZidjNKR3dudDJOSjl5VDlFV3htNmtWMEhQaVF0dVdYQUNITzM4MTBpVGxNZ28zTmNUVDJkdmt1OXQ1NUNndjBhNEhmQUwvSDVoeDFUdXBoandRSWxZYzRjNFptZ1NPeHlXMkhBZXVCUTREOWdXZGpFOS8yYlQ0M2kxMkQ3V3FPbmRqdHl4M1k4c1g3c1BIOG5jQ3RKTGlsbVRyNG9SQUJvQ29KaXFDRzRJZktCT2dqRWNiaklmRDd4QkNneU51Z3krR3BrajFSWTdsRTZ3R2dYUyt3N2R6OXJ4biszb1pQUGJTNWsveW9KM2dhYjhFZm8vVUhad0tNQ3Y0K1hVa0FkWXZnTGZEN3hCSWc2aEJvcVQ5cXFlQnY4L05wOEJvRVhlUDE3NDRWL0JDNUI0RFJ2Y0Frd2QxbFR3QjE5QVplQTc5UDBRTEFRZ2xXMHJKM0xRR1VLWUwzd0llNHdRK1pMNHJ2a242d2xDQkNEb0dmaWlRQ3pNOC83dXE1d0ZMa0xFSnVnUis3OVFmMUFLMFpEQ2JQTXVRVzlLbEpKa0JPdmNBdzNtUW9JZWhUdFA2UTZDSjRrRjV2enRWZG9HbUlLVU1KUWQ4blZmQ0RBd0dndlFTZWczOHBwaEdqcEVBZlJjcmdCMGNDUUxvbndTSWRxUVZ3TVJtdVh3ampnbHpCWHlhcGd4K2M5QUI5Y3Iwb0ZwUGpJZmpCU1EvUXgwdWhpRzd4Vk0rdUJBQmZoU1BDNDYxK1hUNEk2eGVTaGtUbDRDM3crN2pyQVFieFdtaGlNanpYbzJzQndIZmhpZVh4WG44dWgwRERhRWlVSDk0RHYwOFdBdlNSQ1A3SkpmRDdaQ1ZBSDRuZ2o5d0N2MCtXQXZTUkNPbkpOZkQ3WkMxQW44RktrQXpkazN2UUQxS0VBSU1NVjQ2RW1KNlNBbjZZNGdRWXB1VEtFOVBqL2ptQUVGMGlBVVRWU0FCUk5SSkFWSTBFRUZVakFVVFZTQUJSTlJKQVZJMEVFRlVqQVVUVlNBQlJOUkpBVkkwRUVGVWpBVVRWU0FCUk5SSkFWSTBFRUZVakFVVFZTQUJSTlJKQVZJMEVFRlVqQVVUVi9CK1ZiRmQ0bkp5dXp3QUFBQUJKUlU1RXJrSmdnZz09IiwgInNpemVzIjogIjE5MngxOTIiLCAidHlwZSI6ICJpbWFnZS9wbmciLCAicHVycG9zZSI6ICJhbnkgbWFza2FibGUifSwKICAgIHsic3JjIjogImRhdGE6aW1hZ2UvcG5nO2Jhc2U2NCxpVkJPUncwS0dnb0FBQUFOU1VoRVVnQUFBZ0FBQUFJQUNBWUFBQUQwZU5UNkFBQWlwRWxFUVZSNG5PM2RlN1JtZFgzZjhmZmdERWRHNENBekVNQVlHbzAwVmdRUmxJdFlrSXVYUkUyMXNab0tYcktzaVVualNpV0p5M1NsMFdwREt5dlZ0R2wwYVdRRklScU51V2cxdGVXU2FFTGtFa0VoUU1TSUJZUnlWKzRlR0p6KzhYc09jK2JNdVR5WHZmZnY4bjIvMXRyck9jd2FtZS9nczMvZnovN3UyNGI1K2EzYmtTUkpvZXlXdXdCSmtqUThBNEFrU1FFWkFDUkpDc2dBSUVsU1FBWUFTWklDTWdCSWtoU1FBVUNTcElBTUFKSWtCV1FBa0NRcElBT0FKRWtCR1FBa1NRcklBQ0JKVWtBR0FFbVNBaklBU0pJVWtBRkFrcVNBREFDU0pBVmtBSkFrS1NBRGdDUkpBUmtBSkVrS3lBQWdTVkpBQmdCSmtnSXlBRWlTRkpBQlFKS2tnQXdBa2lRRlpBQ1FKQ2tnQTRBa1NRRVpBQ1JKQ3NnQUlFbFNRQVlBU1pJQ01nQklraFNRQVVDU3BJQU1BSklrQldRQWtDUXBJQU9BSkVrQkdRQWtTUXJJQUNCSlVrQUdBRW1TQWpJQVNKSVVrQUZBa3FTQURBQ1NKQVZrQUpBa0tTQURnQ1JKQVJrQUpFa0t5QUFnU1ZKQUJnQkprZ0l5QUVpU0ZKQUJRSktrZ0F3QWtpUUZaQUNRSkNrZ0E0QWtTUUVaQUNSSkNzZ0FJRWxTUUFZQVNaSUNNZ0JJa2hTUUFVQ1NwSUFNQUpJa0JXUUFrQ1FwSUFPQUpFa0JHUUFrU1FySUFDQkpVa0FHQUVtU0FqSUFTSklVa0FGQWtxU0FOdVl1UUxITXpXM09YWUpVdElXRmgzS1hvQ0FNQU9xY1RWNmEzbHI3aitGQVhUSUFhQ1kyZTJrNEsrMXZoZ0pOeXdDZ2lkandwYklzM3ljTkJCcVhBVURyc3VsTDlWaTZ2eG9HdEJZRGdIWmh3NWZhNEhSQWF6RUE2SEUyZnFsdGkvdTRRVUJnQUFqUHBpL0Y0MmtDZ1FFZ0xCdS9KSEFxRUprQklCZ2J2NlNWR0FUaU1RQUVZTk9YTkM1UEQ4UmhBR2lZalYvU0xKd0t0TTJYQVRYSzVpK3BLNjRuYlhJQzBCaDNWRWw5Y0JyUUhnTkFJMno4a29aZ0VHaUhBYUJ5Tm41Sk9SZ0U2dWMxQUJXeitVdkt6WFdvWGs0QUt1UU9KNmtrVGdQcTVBU2dNalovU2FWeWZhcUxBYUFpN2x5U1N1YzZWUTlQQVZUQUhVcFNUVHdsVUFjRFFPRnMvcEpLOHF0dnZmN1M5WDdQV1I4NTVHaEk2NWNob0Z3YjV1ZTNiczlkaEZabTg1ZFVpbkVhLzNLTFFjQVFVQ1lEUUlGcy9KSktNVTNqWDg0Z1VDWURRR0ZzL3BKSzBFWGpYKzZzanh4eXRDR2dITjRGVUJDYnY2UVM5Tkg4Ri8rOXJuUGxNQUFVd3AxQ1VnbjZhdjVMLy8ydWQyVXdBQlRBblVGU0NmcHUva3YvSE5lOS9Bd0FtYmtUU0NyQlVNMS82Wi9uK3BlWEFTQWp2L3lTb25NZHpNY0FrSWxmZWttbEdQcm9mL21mNjNxWWh3RWdBNy9za3JRejE4WGhHUUFHNXBkY1VrbHlIZjJ2OU9lN1BnN0xBREFndjl5U3REYlh5ZUVZQUFiaWwxcFNhWElmL1M5YVhvZnI1VEFNQUFQd3l5eEprM0hkN0o4Qm9HZCtpU1ZwT3E2Zi9USUE5TWd2cnlUTnhuVzBQeHR6RnlDcE8zUG5ublp3MzMvR3d1bm4zZGozbnlHcGZ3YUFucGhhMWJVaG12czR4cW5Ea0tBdXpjMXR4dGNJZDg4QTBBT2J2MlpSU3FPZnhXcC9CNE9CcG1VSTZKNEJvR00yZjAyaWhXWS9pWlgrdm9ZQ2pjc1EwQzBEZ0RTZ2FBMS9ITXYvbXhnSXBHRnNtSi9mdWoxM0VhM3c2Ri9MMmZCblp5RG9Wd2tQQXpyckk0Y2NQY252ZHdyUURTY0FIYkg1QzJ6NGZYQkNvT1U4RmRBTkp3QWRzUG5IWnRQUHh6RFFqWnhUZ0VtUC9wY3lCTXpHQ1lBMEJadCtHWmIrLzJBWWtDYmpCR0JHSHYzSFlkT3ZoMkZnY2ptbUFMTWMvUzl5Q2pBOUp3QXpzUG5IWU9PdnorTC9ad2FCOW5rOXdQU2NBTXpBQU5BdW0zNTdEQVByRzNJSzBNWFIveUlEd0hRTUFGT3krYmZKeHQ4K2c4RGFoZ2dCWFRiL1JZYUF5UmtBcG1RQWFJZE5QeTdEd01yNkRBRjlOSDh3QUV6REFEQUZtMzhiYlB4YVpCRFlWUjhob0svbXY4Z1FNQmtEd0JRTUFIV3o4V3MxQm9GZGRSRUUrbTc4aXd3QWt6RUFUTWptWHk4YnY4WmxFTmpWTkVGZ3FNYS9sQ0ZnZkFhQUNkajg2MlRqMTdRTUFyc2FKd2prYVB4TEdRTEdZd0NZZ0FHZ0xqWitkY1VnVUJjRHdIZ01BR095K2RmRHhxKytHQVRxWVFoWTMyNjVDNUM2WlBOWG4veCtxU1ZPQU1ia0JLQnNMc3dhbXRPQXNqa0JXSjhCWUF3Mi8zTForSldiUWFCY2hvQzFlUXBBMWJMNXF3UitEMVVySndEcjhPaS9QQzY0S3BYVGdQSTRCVmlkRXdCVnhlYXZrdm45VkUyY0FLekJvLzl5dUxDcU5rNER5dUVVWUdWT0FGUThtNzlxNVBkV3BYTUNzQVluQUhtNWdLb1ZUZ1B5Y2dLd01pY0FxN0Q1NTJYelYwdjhQdWZsZXI0eUE0Q0s0MktwRnZtOVZtazhCYkFDMDJJZUxwQ0t3bE1DZVhncVlHZE9BRlFFbTc4aThmdXVFaGdBbEoyTG9TTHllNi9jUEFXd0FrOEJETU1GVUVvOEpUQU1Ud0hzekFuQU1qYi9ZZGo4cFIzY0g0YmgrcjR6QTRBRzUySW43Y3I5UWtNekFHaFFMbkxTNnR3L05DUUR3QktPaC9ybDRpYXR6LzJrWDY3ek94Z0FOQWdYTldsODdpOGFnbmNCTEdFeTdKNExtVFFiN3hEb25uY0RKRTRBMUJ1YnZ6UTc5eVAxeFFBdzR0Ri90MXkwcE82NFAzWEw5VDR4QUtoekxsWlM5OXl2MURVRGdEcmxJaVgxeC8xTFhUSUFxRE11VGxMLzNNL1VGUU9BT3VHaUpBM0gvVTFkTUFEZ0JTR3pjakdTaHVkK054dlhmUU9BWnVRaUpPWGovcWRaR0FBME5SY2ZLVC8zUTAzTEFLQ3B1T2hJNVhCLzFEUU1BSklrQldRQTBNUTgycERLNDM2cFNSa0FOQkVYR2FsYzdwK2FSUGdBNEswZzQzTnhrY3JuZmpxKzZPdC8rQUNnOGJpb1NQVndmOVU0REFCYWw0dUpWQi8zVzYzSEFLQTF1WWhJOVhMLzFWb01BSklrQldRQTBLbzhlcERxNTM2czFSZ0F0Q0lYRGFrZDdzOWFpUUZBdTNDeGtOcmpmcTNsREFDU0pBVmtBTkJPUEVxUTJ1WCtyYVVNQUhxY2k0UFVQdmR6TFRJQUNIQlJrQ0p4ZnhjWUFDUkpDc2tBSUk4R3BJRGM3MlVBQ001RlFJckwvVDgyQTRBa1NRRVpBQUl6L1V0eUhZakxBQkNVTzcya1JhNEhNUmtBSkVrS3lBQVFrR2xmMG5LdUMvRVlBSUp4SjVlMEd0ZUhXQXdBa2lRRlpBQUl4SFF2YVQydUUzRVlBQ1JKQ3NnQUVJU3BYdEs0WEM5aU1BQUU0TTRzYVZLdUcrM2JtTHNBU1JQWkY5Z1AyRHI2WFByelZtQXZZQTdZZlpYUDNZQnR3S09qejZYYm84RER3UDNBQTBzK0YzKytIN2dIdUFPNEM3Z1R1TGZmdjY2a3ZteVluOSs2UFhjUk9jM05iYzVkUXE5TThWWGFBQndFUEdQWjltUEEzaG5yV3NtanBDQ3dHQWh1QWI0ejJtNGVmZDZUclRyTmJPSDA4MjdNWFVPZkZoWWV5bDFDTms0QXBQejJBSjRMSEQzYURnTnFTYWFiU0dIbG9EVit6NE9rWUhBemNBUHdqMHUyNy9WY242UlZPQUZvZUFMZzBYK3hOZ0hIQWNlUUd2N2h4QTNqZDdOeklQZ0g0Rm9NQmtWcGVRcmdCRUJTM3pZQ0x3QmVEcnlVOGtiNXVXd1piVWN2Ky9WYmdHdVdiYmNPVzVyVU5pY0FqVTRBUFBvdndnYmdXT0FWd011QUorY3RwM3JmQmY0ZXVHSzBYWWtYSVE2bTFTbUFFd0JKWFpvRGZocDRDL0MwekxXMDVNbkFDMGNid0hiZ1c2UXc4TlhSNXpkSHZ5NXBIVTRBR3B3QWVQU2Z6UmJnRGNEcG81ODF2UHVCeTRDdmpMWnJnUjlrcmFnaExVNEJuQUJJbXNWVzROOEJyeUVkL1N1ZnZZQ1RSeHZBZmNDbHdDWEEzNUl1TWpRUVNEZ0JhRzRDNE5IL29EWUNid1orR2RnemJ5a2EwNzNBMjRHL3lseEh0VnFiQWpnQmtEU3BFNEIzNHpuKzJzeVRucG9vaGVlN0FCcmkwZjhnOWdjK0Jud2NtNzhDY3AxcGh4TUFhWHduQUIvQUMvd2tOY0FBSUsxdkkzQUc4RGJTdmYyU1ZEMVBBVFRDc1Z4dkRnSStEZndDTm44SmNMMXBoUk1BYVhWSEFHZVRYc0VyU1UxeEF0QUEwM2d2VGdFK2ljMWZXcEhyVHYwTUFOS3VYZ0Y4aFBTYVhrbHFrZ0ZBMnRrcmdkOEJucEM3RUVucWt3R2djbzdoT25VUzZUWS9tNzgwQnRlZnVoa0FwT1E1d08vaGhiR1NnakFBVk16MDNaa0RTVmY3ZTg1Zm1wRHJVTDBNQUlwdUUvQWhmTHFmcEdBTUFJcnVQNUR1OTVla1VBd0FsWExzMW9rVGdEZmtMa0txbmV0Um5Rd0FpbW9lT0N0M0VaS1Vpd0ZBVWIwVCtLSGNSVWhTTGdhQUNqbHVtOW5od00va0xrSnFpZXRTZlF3QWl1amQrTjJYRkp5TG9LSTVGWGh1N2lJa0tUY0RRR1Vjczgxa0EvQXJ1WXVRV3VYNlZCY0RnQ0k1R2ZqeDNFVklVZ2tNQUlya3Jia0xrS1JTR0FBVXhiT0FvM01YSVVtbE1BQlV4UE5yTTNsZDdnS2tDRnluNnVHclR4WEJIUEJUdVlzWTJIZUJid0UzQXJlUHR0dUFlNEVIZ1B0SDI2UEF0aVdmbTBqL3ZaNDQyaFovM2d6c0QrdzMrbHk2SFFUc1BjeGZTMUpYREFDSzRFV2tSLysyNmg3Zzc0QXJnU3VBYjVBQ3dEUWVHVzMzVC9pLzJ4OTRPdkJqbyszcG8rMUEwdDBYa2dwakFGQUVQNUc3Z0I3Y0FQd0ZjQ0h3TmVBSFdhdUJPMGJiVjViOSt0N0FjMGJiRWFTbk1QcnFaYWtBRytibnQyN1BYVVJPYzNPYmM1Y3dGcytyVFcwVDZjaDRyOXlGZE9BeDRQUEFKNEJMTXRjeWk2ZVN3c0NSd1BHa2ljR1FmZ1g0NDRIL3pIQVdUai92eHR3MWpHTmg0YUhjSldUakJFQ3RPNG8ybXY5bmdROEEzODVkU0FkdUhtMmZHLzN6QWFRZzhNTFI1OVpNZFVtaEdBRFV1aGZrTG1CRzN3RitEYmc0ZHlFOXVnMzR6R2piUUhwWTAvSEFpMGtCenJ1VnBCNFlBTlM2NDNNWE1JTXZBMjhqWGJVZnhYYmd1dEgyVWRJMDRDWEF5NEJqY2MyU09tT3lyb0RuLzZlMk8zQm83aUttOUdmQW00blYvRmR5Ri9DSHdHbWtsemlkQVZ3QUxPUXNTdXR6M1NxZmFWb3RleGJwSXNEYWZJbDBvZHEyM0lVVTVsNTJuQ3JZbS9Sc2g1OG0zV0VnYVVKT0FOU3l3M0lYTUlYYmdGL0U1citlKzRCelNTSGdaT0REcEljZFNScVRBVUF0cS9ITmYrOWk4b2Z3UlBlUHdKbWthd1RlU0xwVjBnQWxyY05UQUdyWjAzTVhNS0hMZ0l0eUYxR3h4NEMvR20zN2thNGJlUDNvWjBuTE9BRW9uQmZTekdUb0I4ek02c081QzJqSW5hVG5KaHdEdkozME1DZ056UFdyYkU0QTFLck4xUFhJMmUrUmpselZyVzJraHloOWxuUk55SnZ3RGdJSk1BQ29YUWZrTG1CQ0Y1RkcyT3JQVmNBN2NoY2hsY0pUQUdyVmdia0xtTkFWdVF1UUZJc0JRSzJxN2NLdmIrUXVRRklzQmdDMWFqNTNBUk82T1hjQmttSXhBQlRNSzJoblVsc0E4TjUvTmNsMXJGd0dBTFdxdGxjQVA1eTdBRW14R0FEVXFybmNCVXlvdG5vbFZjNEFvRmJWZG92cjNya0xrQlNMQVVDdHF1MHRnUDhrZHdHU1lqRUFxRlhiY3hjd29VTnpGeUFwRmdPQVd2WDkzQVZNNklXNUM1QVVpd0ZBcmFydHF2cmpxZS9oUlpJcVpnQlFxMnFiQUd3a3ZjdGVrZ1poQUNpVUQ4K1lXVzBUQUlDM1VOODdES1IxdVo2VnlRQ2dWajJVdTRBcDdBRjhFUGRMU1FOd29WR3Jic3Rkd0pTT0FkNmJ1d2hKN1RNQXFGWGZ5VjNBREU0RDNnYzhJWGNoa3RwbEFGQ3JiczFkd0l4T0I4N0Rhd0lrOWNRQW9GWjlEM2d3ZHhFek9nNDRIM2d6OVQzYVdGTGhEQUJxV2MybkFSYnRCYndidUFoNExiQjcxbW9rTmNNQW9KWmRtN3VBRGgwTXZCKzRHRGdEZUdyZWNpVFZ6Z0NnbG4wOWR3RTkyQjk0Ty9EWHdLZEkxd3BzeVZxUnBDcDVYbEV0YXpFQUxOcEF1bVh3R09BOXdKWEFYNDYyYTZudlpVaVNCbVlBVU11dUJiYlIvdmY4Q2NCUm8rMVhnWHVBUzRHdkFKY0Izd0Ira0swNlNVVnFmV0ZVYk44SHJnT2VuYnVRZ2UwTHZHeTBRYm9iNGlyZ0N0SlU1R3JxdjAxUzBvd01BR3JkaGNRTEFNczlDVGgydEMyNm14UUtyaDU5WGdYY1BueHBrbkl4QUtoMS93ZjQ1ZHhGRkdnTDhLTFJ0dWdPZGc0RVZ3TjNEbCthcENFWUFOUzZhMGpqN29OeUYxS0IvWUdUUjl1aTI5aDVVbkExYVhvZ3FYSUdBRVZ3UHZERzNFVlU2b0RSOXVJbHYzWXJPMDhLdmc3Y08zeHBrbVpoQUZBRWY0WUJvRXNIamJhWGpQNTVPL0J0VWhDNEFyZ2M3enlRaW1jQVVBUlhrbzVVRDh0ZFNLTTJBRThiYmE4YS9kcjl3RmVCUzBpM0kxNE5QSmFsT2trck1nQW9pbk9BMzg1ZFJDQjdBU2VPTmtpQjRCTGdTNlNIRmJYd25nYXBhZ1lBUmZFNTROK1Q3cEhYOFBZQ1RoMXRBTjhDTGlEZHBYRUZuaTZRQnVlN0FCVEZJOERIY3hlaHh6MGQrRG5nVDRDL0EzNkw5RmhqMXlScElPNXNpdVFqd0YyNWk5QXV0Z0N2SjczYzZETGdONEJuWnExSUNzQUFvRWdleE9zQVNyY2Y4QmJnaThEL0F0NEE3Sm0xSXFsUkJnQkY4eW5nK3R4RmFDei9ESGd2NmJiQ000RkQ4cFlqdGNVQW9HZ2VBOTZOcjh1dHlXYmdYNU1lNkhRT2NGemVjcVEyR0FBS3RYRDZlVGZtcnFGaEZ3Ti9rTHNJVGVWRTRKUEFud0wvUEc4cEdwZnJXWmtNQUlycVREd1ZVTE1qZ1hPQlB3YU95RnlMVkNVRGdLSmFBTjRPUEpxN0VNM2srY0NmQTcrSEwzeVNKbUlBVUdUWEFiK2V1d2gxNGllQmk0QmZ3QWVjU1dNeEFDaTZUd01mekYyRU9yRUg4RTdTVXg5OWpvQzBEZ09BQkI4ZzNSNm9OandMK0R6d1Z0S0xpaVN0d0FBZ0piOU91czFNYmRoSWV2ZkRId0Q3WksxRUtwUUJRRXEyQVQ5UHVyMU03VGlSZEVyZ0dabnJrSXBqQUpCMjJBYThBL2hvN2tMVXFZTkpkd29jbTdrT3FTZ0dnSUw1OEl3c3RnUHZBLzR6dnFLMkpYdVMzZ2I1a3R5RlJPTTZWaTREZ0xTeUR3RnZCTzdPWFlnNnN6dndQNERqY3hjaWxjQUFJSzN1eThCTGdVdHlGNkxPYkNLOUZ2cXczSVZJdVJrQXBMWGRRWG9Selg4alhTT2crajJKOUZLaHArVXVSTXJKQUNDdDd6SGd0NEdYQTFka3JrWGQyQmM0bXhRR3BKQU1BTkw0cmdOZURid0x1RGR6TFpyZGp3THZ5VjJFbElzQm9IQmVRVnVjN2NBbmdCZU5QajB0VUxmWEFLL01YVVNyWEwvS1pnQ1Fwbk0zYVJMd0l1QXpwTk1FcXROdkFVL0pYWVEwTkFPQU5KdWJnRE9BVTBoUG5QUFpBZlhaaS9UWVlDa1VBNERValJ1QVh3Sk9JRDFKOEw2ODVXaENQd2tjbWJzSWFVZ0dBS2xiTjVHZUpIZzA2YWp5K3J6bGFBSy9rYnNBYVVnR2dBcDRJVTJWSGdMT0EwNEZYZ3Y4RVU0RlNuY0U4SXJjUmJUQ2RhdDhCZ0NwZjVjQTd3U2VTM3BIL1Y4QUMxa3IwbXJlbHJzQWFTZ2JjeGNnQmZJbzhMOUgyNTZrQ3dkUElsMDNzRSsrc3JURXMwalhBbncxZHlGUzN3d0FVaDRQa0Y1UisrZkFFMGpUZ1pOSXR4VStNMXRWQW5nVEJnQUZzR0YrZnV2MjNFWGtORGUzT1hjSlk1czc5N1NEYzllZ1FSeEF1b2p3ZWNEemdVT0FEVmtyaW1VYmNDenBQUkNhUWszbi94Y1dIc3BkUWpaT0FLVHkzQVo4ZHJRQnpMTWpERHdQT0pUMGFsdjFZeVB3TDBodkRaU2FaUUNReW5jdmNNRm9nL1JLMjBOSnB3MFd0NFB5bE5hc1V6RUFxSEVHQUtrK2p3SlhqcmFQalg3dGgwaEI0TWpSNTZIQVhKYnEybkFrNlkyQjkrUXVST3FMMXdCVWRBMEFlQjJBeHJhUkhWT0NJMGdOemVmZFQrWU0wbnNlTklHYXp2K0Qxd0JJYXM4MjRHdWpiZEYrN0R3bE9BeW5CR3M1QlFPQUdtWUFrT0s0a3gzUElZQjBMY0ZocEFzTGp5SmRaRGlmcDdRaVBUOTNBVktmREFCU1hJK1M3bmRmdk9kOU4rRFp3QXVBNDBrTmNGT2Uwb3F3aFhSeDVhMjVDNUg2NERVQWxWMERBRjRIb01FOGlmU1V3bE9BazRuNXRNS2ZBNzZZdTRoYTFIYitIMkpmQStDN0FDU3Q1a0hTZXd2ZVFicHU0R2RKenlaNE9HZFJBenNzZHdGU1h6d0ZJR2tjMjRBTFI5dGV3S3VCMDBoUEtXeVpBVUROY2dKUW9SckhiR3JLL2NBNXBJZmx2Qm00SW04NXZmclIzQVhVd25XcFBnWUFTYk80Q0hnVjhCYmdwc3kxOU9FQVhDZlZLTC9Za3Jwd1B1bEN3ZDhIV3Jxd2VDUHArUWxTY3d3QWxYTGNwZ0k5QXJ3WCtEZkE5elBYMGlYZnM3QU8xNk02R1FBa2RlMTg0QTIwRXdJT3pGMkExQWNEZ0tRK1hFcTZmYkNGMHdHZUFsQ1REQUFWYyt5bXduMEJPQzkzRVIzWUkzY0JKWE1kcXBjQlFGS2Z6Z1R1eWwzRWpKNll1d0NwRHdhQXlwbStWYmdIZ1EvbkxtSkdCb0JWdVA3VXpRQWdxVytmb080TEFqMEZvQ1laQUNUMTdVSGdndHhGek1BSmdKcGtBR2lBWXpoVjRNdTVDNWpCaHR3RmxNaDFwMzRHQUVsRHVEeDNBVE40TkhjQlVoOE1BSTB3amF0d041SGVLRmlqV3V2dWpldE5Hd3dBa29hd0RmaC91WXVZa2hNQU5ja0FJR2tvOStVdVlFb1A1UzVBNm9NQm9DR081VlM0V2h2cC9ia0xLSW5yVERzTUFKS0dzbnZ1QXFaVTYrUkNXcE1Cb0RHbTgxMzhFWEJrN2lJRXdGNjVDNWlTQVdERTlhVXRCZ0MxN2xqZ1Q0RnpnR2RucmlXNi9YTVhNS1U3Y2hjZzljRUEwQ0JUK29wT0JENFBmQlNEUUE0SEFYdm1MbUpLdCtjdW9BU3VLKzB4QUNpYUY1T0N3RG5BVVpscmllU3czQVhNd0FtQW1tUUFhSlJwZlYwbkFuOENmQW80SVc4cElidzRkd0ZUdWhONEpIY1J1Ym1ldE1rQW9PaU9BVDRPZkJGNE5iQXhiemxOZWlKd2N1NGlwdlR0M0FWSWZURUFOTXpVUHBGbkFoOEEvZ2I0ZVdDZnJOVzA1YlhVKzk4emZBQndIV21YQVVEYTJZSEF1NEJMZ2Y5Q0NnYWEzaDZrUUZXcmIrVXVRT3FMQWFCeHB2ZXBQUkY0SGVuVXdHZUFWd0Z6V1N1cTB6dEpkd0RVNnByY0JlVGsrdEUyQTRDMHZ1Y0JId1F1QTM0VE9DUnJOZlU0Q1hoajdpSm1GRG9BcUcwR2dBQk04WjNaQi9oWjRIemdjOENiZ0gwejFsT3lRNEhmcGU0MTVoYmd1N21MeU1WMW8zMDE3NXlhZ0R0ejV3NEgzZ05jRG53TWVBV3dPV3RGNVhnKzhBbmdTYmtMbWRIbHVRdkl4ZlVpQm05NWttYXpFVGhsdEgwZitFdlNnNFl1b3Q2MzM4M2lOY0Ivb28zckpTN0pYWURVcHczejgxdTM1eTRpcDdtNVdBZHRjK2VlZG5EdUdnYVc2MGhtQWJnWXVHQzB0ZjQ0MlMya3h2K3kzSVYwNkVRQzNnWVk3ZWgvWVNGaVRrK2NBRWo5bUNOZEJIY1NxVEZlQTN3SitHdmdxN1R6ZExrNTBuVVIvNVo2bi9XL2twc0kyUHdWaXhPQVlCTUFDRGNGS1BGbzVtSFNjd1l1RzIxZnA3NUFzQVU0RFRnZDJDOXpMWDA0bTNTTlJ5alJqdjRoOWdUQUFCQXdBRUNvRUZERGd2WUljQlZ3SlhEMWFQczJVTnErdVNkd0t2QnkwdnNUTnVVdHAxYy9BL3h0N2lLR0ZMSDVRK3dBNENrQUtiL2RTVzhtWFBwMndnZUFmd0MrQ1Z3Lytyd0J1QTE0YktDNjlnT2VSWG9Pd25Ha04vcEZXRFB1SWsxb3BLWTVBUWc2QVlBd1U0RFdqbXEya2U1UHZ4bTRsZlMydXNYdHU4RDlwUEJ3UCttdWhHM0FvNlRRc0J1cGdXOGloWTY5Z1huUzh3MjJBRThCZmhoNEt2RGpvMStMNlBlQjkrWXVZa2hSai80aDlnVEFBQkE0QUVDSUVCQjJZZFBVZm9KQVR3Q00zUHdoZGdEd1FVQ1N0TVBYQ05UOEZac0JJTGpvNlY5YTV1emNCUXpKL1Q4MkE0QmNCS1RrZHVBTHVZc1lpdnU5REFDU2xIeUlkTkdrRklJQlFJQkhBd3J2TnVBUGN4Y3hGUGQzZ1FGQVM3Z29LTEQvVG4xUFk1eUsrN2tXR1FDMEV4Y0hCWFFkOE1uY1JRekIvVnRMR1FBa1JmZWJEUGQwUmFrWUJnRHR3cU1FQmZJcGdqejIxLzFheXhrQXRDSVhDd1Z3Sy9BZmN4Y3hCUGRucmNRQW9GVzVhS2hoUHdEZVFYcHZRdFBjajdVYUE0Q2tpUDRyOEpYY1JVZzVHUUMwSm84ZTFLQUxnZC9OWGNRUTNIKzFGZ09BMXVVaW9vWmNBL3dTMFB4YlVOMXZ0UjREZ01iaVlxSUczQUs4Q1hnd2N4MjljMy9WT01JSGdNanZncDZVaTRvcWRpdndPdUNPM0lYMHpmMTBmTkhYLy9BQlFKTnhjVkdGYmdWZUM5eVV1NUMrdVg5cUVnWUFUY3hGUmhXNUh2aVgyUHlsWFJnQUpMWHFFbEx6dnpWM0lWS0pEQUNhaWtjYkt0elp3T3VCKzNJWE1nVDNSMDNEQUtDcFZiTG9YRXFBVzc3MHVBZUFYd1RlQTJ6TFhNc2dLdGtQVlNBRGdHWlN3ZUx6cjRCamdmY0JmNSs1RnZYcll1QlU0UE81Q3hsS0JmdWZDclpoZm42clIwZkEzTnptM0NWVWJlN2MwdzdPWGNPWW5nYThFdmlwMGMrcTMzM0ErNEh6Q0RUdHNmblBKdm90Z0dBQWVKd0JZSFlWaFlCRmg1S0N3RXVCSDhsY2l5YTNIZmdNY0Nad2QrWmFCbVh6bjUwQndBRHdPQU5BTnlvTUFZditLWEFLYVlSOE9KNGVLOTJYZ0xPQXEzTVhNalNiZnpjTUFBYUF4eGtBdWxOeENGaTBCVGlaRkFaZUNPeVJ0eHd0OFRmQTd3Q1g1UzRrQjV0L2R3d0FCb0RIR1FDNjFVQUlXRFFIdkFBNEFUZ09PQ1J2T1NGdEE3NEFmQmk0Tm5NdDJkajh1MlVBTUFEc3hCRFFyWVpDd0ZKYlNJSGd1TkhXNHQreEZQOFgrQlR3YWVDdXZLWGtaZlB2bHMwL01RQXNZUURvWHFNaFlLbURTSUhnV09Bb0RBU3p1cHQwdFA4L2djc0pkRlgvYW16KzNUTUFKQWFBSlF3QS9Ra1FCQmJ0QXp4bnlYWTRzRysyYXVwd0EzQVJjQ0hwd1UyUDVTMm5ERGIrL2hnQUVnUEFFZ2FBZmdVS0FjdjlDRHZDd0ROSjF4SHNsN09nekc0blBhZi9VdEpGZlRhNlpXeisvVElBSkFhQVpRd0IvUW9jQXBhYkp3V0JaeXo3M0Q5blVUMTRBTGdHdUdxMGZZMEFiK2FiaGMyL1h6Yi9IUXdBeXhnQSttY0lXTlBld0ZPQkh5WmRYL0NVMFhiUTZOZTJBQnV5VmJleWJjQXR3TTJrNW40RDhFM1NxM2g5RTk4RWJQNzlNd0RzWUFCWXhnQXdERVBBMUhZSERpUmRWN0FQOE9UUjUrTFA4Nk9mOXdhZU9QcjltMGJiMHA4M0FSdEo1OXQvTVBwOERIZ0VlQmo0L3VqelFkS2pkdThkYmQ4alhhaDNPM0RINlBOT1BHOC9NNXYvTUF3QU94Z0FWbUFJR0lZaFFFcHMvc093K2UvTUFMQUNBOEN3REFLS3lzWS9MQVBBem56ZXViSnpFVlJFZnUrVm13RkFSWEF4VkNSKzMxVUNUd0dzd3RNQStYaEtRSzJ5OGVmaitIOVhUZ0JVSEJkSnRjanZ0VXBqQUZpRmFURXZGMHUxeE85elhxN25LL01Vd0JvOERWQUdUd21vVmpiK01oZ0FWbVlBV01PUUFlRDY5Kzk3NlhxLzU1QmZ1K2ZvSVdvcGtTRkF0Ykg1bDhNQXNESUR3RHI2RGdIak5QN2xEQUpTdVd6OFpiSDVyODRBc0k2K0FzQTBqWCs1cUVIQUVLQlMyZnpMWXdCWW5RRmdERjJHZ0M0YS8zSUdBU2t2RzMrWmJQNXI4eTZBQWZYUi9Qdjg5NWJPUlZjbDhIdW9XamtCR05Pc1U0QWhtblRVU1FBNERkRHdiUHhsOCtoL2ZRYUFNYzBTQUlZOFFvOGNBc0Fnb1A3WitPdGdBRmlmcHdCNk52UjRQdXJwZ0VVdXp1cVQzeSsxWkdQdUFtcXhzUENRRHdhcXhPSWk3VFJBWGJIeDE4V2ovL0Y0Q21BQ2t3YUFuRWZqMFU4RkxHVVEwTFJzL0hVeUFJekhDY0FFbkFMVXlZbUFKbVhqcjVmTmYzeE9BS1l3VGdnbzRWeThVNENWR1FTMEdodC8zV3orazNFQ29IQ2NDR2c1Rzc4aWNnSXdwYldtQUNVYy9TOXlDckErZzBCY052NTJlUFEvT1NjQUNtOXBFekFNdE0rbUx5VUdnQ2w1UVdDYlBEM1FMaHQvdXp6Nm40NEJRRnFCVTRFMjJQU2wxUmtBWnVBVUlBYW5Bdld4OGNmaDBmLzBEQUF6TWdURTRWU2diRGI5ZUd6K3N6RUFTRk13REpUQnBpOU56d0RRQWFjQXNSa0dobVhURjNqMDN3VURRRWNNQVlKZG01T0JZSFkyZkMxbjgrK0dEd0xxMkdJSUtPRmhRRDRFcUR3R2d2WFo4TFVXbTM5M25BQklBM0pDc0NzYnZwU0hFNEFlbERBRjhPaS9YaTJIQXB1OVp1SFJmN2VjQVBUQTZ3RTBpOVdhWkUzQndFYXZydG44dStjRW9FZHpjNXV6VEFFOCtvOXJpSkJnYzlmUWJQNzljQUlnTmNUbUxHbGN1K1V1b0dVTEN3OE5malR1MGIra2xuajAzeDhEUU0rR0RBRTJmMGt0c2ZuM3l3QXdnQ0ZDZ00xZlVrdHMvdjB6QUF5a3p4Qmc4NWZVRXB2L01Md0xZR0JkUGlQQXhpK3BOVGIvNFJnQU1sajZqSUJwZ29DTlgxS0xiUDdETWdCa3N2eEJRZU1FQVJ1L3BGYlovSWRuQU1qSXB3VktrczAvRnk4Q3pNZ3Z2YVRvWEFmek1RQms1cGRmVWxTdWYza1pBQXJnVGlBcEd0ZTkvQXdBaFhCbmtCU0Y2MTBaREFBRmNhZVExRHJYdVhJWUFBcmp6aUdwVmE1dlpmRjF3QVZhM0VtOFRWQlNDMno4WlhJQ1VEQjNHa20xY3gwcmx3R2djTzQ4a21ybCtsVTJUd0ZVd0ZNQ2ttcGk0NitERTRDS3VGTkpLcDNyVkQwTUFKVng1NUpVS3RlbnVuZ0tvRUtlRXBCVUVodC9uWndBVk15ZFRsSnVya1AxY2dKUU9hY0Jrbkt3OGRmUEFOQUlnNENrSWRqNDIyRUFhSXhCUUZJZmJQenQ4UnFBUnJtelN1cUs2MG1ibkFBMHpHbUFwRm5ZK050bUFBaGc2VTVzR0pDMEZwdCtIQWFBWUp3S1NGcUpqVDhlQTBCUUJnRkpZT09QekFBUW5LY0hwSGhzK2dJRGdKWndLaUMxemNhdnBRd0Eyc1h5UmNKQUlOWEpocSsxR0FDMExrOFRTUFd3Nld0Y0JnQk54T21BVkJZYnZxWmxBTkJNVmxwOERBVlNQMnoyNnBJQlFKMWJhNUV5SEVocnM4bHJLQVlBRGNyRlRaTEs0TXVBSkVrS3lBQWdTVkpBQmdCSmtnSXlBRWlTRkpBQlFKS2tnQXdBa2lRRlpBQ1FKQ2tnQTRBa1NRRVpBQ1JKQ3NnQUlFbFNRQVlBU1pJQ01nQklraFNRQVVDU3BJQU1BSklrQldRQWtDUXBJQU9BSkVrQkdRQWtTUXJJQUNCSlVrQUdBRW1TQWpJQVNKSVVrQUZBa3FTQURBQ1NKQVZrQUpBa0tTQURnQ1JKQVJrQUpFa0t5QUFnU1ZKQUJnQkprZ0l5QUVpU0ZKQUJRSktrZ0F3QWtpUUZaQUNRSkNrZ0E0QWtTUUVaQUNSSkNzZ0FJRWxTUUFZQVNaSUNNZ0JJa2hTUUFVQ1NwSUFNQUpJa0JXUUFrQ1FwSUFPQUpFa0JHUUFrU1FySUFDQkpVa0FHQUVtU0FqSUFTSklVa0FGQWtxU0FEQUNTSkFWa0FKQWtLU0FEZ0NSSkFSa0FKRWtLeUFBZ1NWSkFCZ0JKa2dJeUFFaVNGSkFCUUpLa2dBd0FraVFGWkFDUUpDa2dBNEFrU1FFWkFDUkpDc2dBSUVsU1FBWUFTWklDTWdCSWtoU1FBVUNTcElBTUFKSWtCZlQvQVVjV3hlSWhzVG90QUFBQUFFbEZUa1N1UW1DQyIsICJzaXplcyI6ICI1MTJ4NTEyIiwgInR5cGUiOiAiaW1hZ2UvcG5nIiwgInB1cnBvc2UiOiAiYW55IG1hc2thYmxlIn0KICBdLAogICJjYXRlZ29yaWVzIjogWyJwcm9kdWN0aXZpdHkiLCAiZWR1Y2F0aW9uIiwgImZpbmFuY2UiXSwKICAibGFuZyI6ICJrbyIKfQ==">
+<link rel="apple-touch-icon" href="data:image/png;base64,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">
+<title>SHU 90일 마스터 플랜</title>
+<style>
+:root {
+  --bg: #0f0f14;
+  --bg2: #16161e;
+  --bg3: #1e1e2a;
+  --border: rgba(255,255,255,0.08);
+  --border2: rgba(255,255,255,0.14);
+  --text: #e8e8f0;
+  --muted: #6b6b80;
+  --stock: #1db97a;
+  --stock-bg: rgba(29,185,122,0.12);
+  --stock-border: rgba(29,185,122,0.3);
+  --prop: #f0a030;
+  --prop-bg: rgba(240,160,48,0.12);
+  --prop-border: rgba(240,160,48,0.3);
+  --ai: #8b7cf8;
+  --ai-bg: rgba(139,124,248,0.12);
+  --ai-border: rgba(139,124,248,0.3);
+  --red: #f04060;
+  --safe: env(safe-area-inset-bottom, 0px);
+}
+* { box-sizing: border-box; margin: 0; padding: 0; -webkit-tap-highlight-color: transparent; }
+html, body { height: 100%; background: var(--bg); color: var(--text); font-family: -apple-system, 'SF Pro Display', sans-serif; overflow: hidden; }
+
+/* ── SPLASH ── */
+#splash {
+  position: fixed; inset: 0; background: var(--bg);
+  display: flex; flex-direction: column; align-items: center; justify-content: center;
+  z-index: 999; transition: opacity .5s;
+}
+#splash h1 { font-size: 28px; font-weight: 700; letter-spacing: -0.5px; margin-bottom: 6px; }
+#splash p { color: var(--muted); font-size: 14px; }
+.splash-bar { width: 200px; height: 3px; background: var(--bg3); border-radius: 2px; margin-top: 28px; overflow: hidden; }
+.splash-fill { height: 100%; background: linear-gradient(90deg, var(--stock), var(--ai)); border-radius: 2px; animation: fillbar 1.8s ease forwards; }
+@keyframes fillbar { from{width:0} to{width:100%} }
+
+/* ── LAYOUT ── */
+#app { display: flex; flex-direction: column; height: 100%; }
+#header {
+  padding: 54px 20px 14px;
+  background: var(--bg);
+  border-bottom: 0.5px solid var(--border);
+  flex-shrink: 0;
+}
+.header-row { display: flex; align-items: center; justify-content: space-between; }
+.header-title { font-size: 22px; font-weight: 700; letter-spacing: -0.5px; }
+.header-sub { font-size: 12px; color: var(--muted); margin-top: 2px; }
+.notif-btn {
+  width: 38px; height: 38px; border-radius: 50%;
+  background: var(--bg3); border: 0.5px solid var(--border2);
+  display: flex; align-items: center; justify-content: center;
+  font-size: 18px; cursor: pointer; position: relative;
+}
+.notif-dot {
+  width: 8px; height: 8px; background: var(--red); border-radius: 50%;
+  position: absolute; top: 4px; right: 4px; display: none;
+}
+
+/* ── TABS ── */
+.tab-row {
+  display: flex; gap: 6px; padding: 12px 20px 0;
+  overflow-x: auto; flex-shrink: 0;
+  -webkit-overflow-scrolling: touch; scrollbar-width: none;
+}
+.tab-row::-webkit-scrollbar { display: none; }
+.tab {
+  padding: 7px 16px; border-radius: 20px; font-size: 13px; font-weight: 500;
+  border: 0.5px solid var(--border2); background: var(--bg2);
+  color: var(--muted); cursor: pointer; white-space: nowrap; transition: all .15s;
+}
+.tab.t-today { background: rgba(29,185,122,0.15); color: var(--stock); border-color: var(--stock-border); }
+.tab.t-m1 { background: var(--stock-bg); color: var(--stock); border-color: var(--stock-border); }
+.tab.t-m2 { background: var(--ai-bg); color: var(--ai); border-color: var(--ai-border); }
+.tab.t-m3 { background: var(--prop-bg); color: var(--prop); border-color: var(--prop-border); }
+
+/* ── SCROLL AREA ── */
+#content {
+  flex: 1; overflow-y: auto; -webkit-overflow-scrolling: touch;
+  padding: 12px 16px calc(80px + var(--safe)) 16px;
+}
+
+/* ── TODAY CARD ── */
+.today-banner {
+  background: var(--bg2); border: 0.5px solid var(--border2);
+  border-radius: 16px; padding: 16px; margin-bottom: 12px;
+}
+.today-date { font-size: 13px; color: var(--muted); margin-bottom: 4px; }
+.today-theme { font-size: 18px; font-weight: 700; margin-bottom: 8px; }
+.today-progress { display: flex; align-items: center; gap: 10px; }
+.prog-bar { flex: 1; height: 4px; background: var(--bg3); border-radius: 2px; overflow: hidden; }
+.prog-fill { height: 100%; border-radius: 2px; transition: width .4s; }
+.prog-text { font-size: 12px; color: var(--muted); white-space: nowrap; }
+.tag-row { display: flex; gap: 6px; margin-top: 10px; }
+.tag { padding: 3px 10px; border-radius: 10px; font-size: 11px; font-weight: 600; }
+.tag-s { background: var(--stock-bg); color: var(--stock); }
+.tag-p { background: var(--prop-bg); color: var(--prop); }
+.tag-a { background: var(--ai-bg); color: var(--ai); }
+
+/* ── TIME BLOCKS ── */
+.section-label { font-size: 11px; font-weight: 600; color: var(--muted); letter-spacing: 0.5px; text-transform: uppercase; margin: 16px 4px 8px; }
+
+.tblock {
+  background: var(--bg2); border: 0.5px solid var(--border);
+  border-radius: 14px; margin-bottom: 8px; overflow: hidden;
+  transition: border-color .15s;
+}
+.tblock.active { border-color: var(--border2); }
+.tblock.done { opacity: 0.5; }
+.tblock.current { border-color: var(--stock); box-shadow: 0 0 0 1px rgba(29,185,122,0.2); }
+.tblock-head {
+  display: flex; align-items: center; gap: 12px;
+  padding: 12px 14px; cursor: pointer;
+}
+.tblock-check {
+  width: 22px; height: 22px; border-radius: 50%;
+  border: 1.5px solid var(--border2); flex-shrink: 0;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 12px; transition: all .15s; background: var(--bg3);
+}
+.tblock.done .tblock-check { background: var(--stock); border-color: var(--stock); }
+.tblock.current .tblock-check { border-color: var(--stock); }
+.tblock-left { flex: 1; min-width: 0; }
+.tblock-time { font-size: 11px; color: var(--muted); margin-bottom: 2px; }
+.tblock-title { font-size: 14px; font-weight: 500; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.tblock-badge { flex-shrink: 0; }
+.badge { width: 8px; height: 8px; border-radius: 50%; }
+.badge-s { background: var(--stock); }
+.badge-p { background: var(--prop); }
+.badge-a { background: var(--ai); }
+.badge-r { background: var(--muted); }
+
+.tblock-body { padding: 0 14px 14px 48px; display: none; }
+.tblock-body.open { display: block; }
+.tblock-detail { font-size: 13px; color: var(--muted); line-height: 1.7; }
+.tblock-detail b { color: var(--text); font-weight: 500; }
+.complete-btn {
+  margin-top: 10px; padding: 9px 18px; border-radius: 22px;
+  background: var(--stock-bg); color: var(--stock); border: 0.5px solid var(--stock-border);
+  font-size: 13px; font-weight: 500; cursor: pointer; transition: all .15s;
+}
+.complete-btn:active { transform: scale(0.96); }
+.complete-btn.done-btn { background: var(--bg3); color: var(--muted); border-color: var(--border); }
+
+/* ── WEEK NAV (within month) ── */
+.week-nav { display: flex; gap: 5px; margin-bottom: 10px; flex-wrap: wrap; }
+.wbtn {
+  padding: 5px 11px; border-radius: 8px; font-size: 11px; cursor: pointer;
+  border: 0.5px solid var(--border); background: var(--bg2); color: var(--muted);
+}
+.wbtn.on { background: var(--bg3); color: var(--text); border-color: var(--border2); font-weight: 500; }
+
+/* ── DAY CARD (month view) ── */
+.day-card {
+  background: var(--bg2); border: 0.5px solid var(--border);
+  border-radius: 14px; margin-bottom: 8px; overflow: hidden;
+}
+.day-head {
+  display: flex; align-items: center; gap: 10px;
+  padding: 12px 14px; cursor: pointer;
+}
+.day-num { font-weight: 600; font-size: 13px; min-width: 72px; flex-shrink: 0; }
+.day-lbl { font-size: 12px; color: var(--muted); flex: 1; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.day-tags { display: flex; gap: 4px; flex-shrink: 0; }
+.dtag { width: 8px; height: 8px; border-radius: 50%; }
+.today-dot { width: 6px; height: 6px; background: var(--red); border-radius: 50%; flex-shrink: 0; }
+.day-body { display: none; }
+.day-body.open { display: block; }
+.mini-block {
+  display: flex; gap: 10px; padding: 9px 14px;
+  border-top: 0.5px solid var(--border);
+}
+.mini-time { font-size: 10px; color: var(--muted); min-width: 72px; flex-shrink: 0; padding-top: 2px; }
+.mini-title { font-size: 12px; font-weight: 500; margin-bottom: 2px; }
+.mini-detail { font-size: 11px; color: var(--muted); line-height: 1.6; }
+.mini-detail b { color: var(--text); font-weight: 500; }
+
+/* ── BOTTOM NAV ── */
+#bottom-nav {
+  position: fixed; bottom: 0; left: 0; right: 0;
+  padding: 10px 0 calc(10px + var(--safe));
+  background: rgba(15,15,20,0.92); border-top: 0.5px solid var(--border);
+  backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px);
+  display: flex; justify-content: space-around;
+}
+.nav-item {
+  display: flex; flex-direction: column; align-items: center; gap: 3px;
+  padding: 6px 18px; cursor: pointer; color: var(--muted);
+  font-size: 10px; font-weight: 500; transition: color .15s;
+}
+.nav-item.active { color: var(--stock); }
+.nav-icon { font-size: 20px; }
+
+/* ── NOTIF PANEL ── */
+#notif-panel {
+  position: fixed; inset: 0; background: rgba(0,0,0,0.6);
+  z-index: 500; display: none; align-items: flex-end;
+  backdrop-filter: blur(4px); -webkit-backdrop-filter: blur(4px);
+}
+#notif-panel.open { display: flex; }
+.notif-sheet {
+  width: 100%; background: var(--bg2); border-radius: 20px 20px 0 0;
+  padding: 20px 20px calc(30px + var(--safe));
+  border-top: 0.5px solid var(--border2);
+}
+.notif-handle { width: 36px; height: 4px; background: var(--border2); border-radius: 2px; margin: 0 auto 20px; }
+.notif-title { font-size: 18px; font-weight: 700; margin-bottom: 16px; }
+.notif-row { display: flex; align-items: center; justify-content: space-between; padding: 12px 0; border-bottom: 0.5px solid var(--border); }
+.notif-label { font-size: 15px; }
+.notif-sub { font-size: 12px; color: var(--muted); margin-top: 2px; }
+.toggle {
+  width: 44px; height: 26px; border-radius: 13px;
+  background: var(--bg3); border: 0.5px solid var(--border2);
+  position: relative; cursor: pointer; transition: background .2s;
+}
+.toggle.on { background: var(--stock); border-color: var(--stock); }
+.toggle-thumb {
+  width: 20px; height: 20px; background: white; border-radius: 50%;
+  position: absolute; top: 3px; left: 3px; transition: transform .2s;
+}
+.toggle.on .toggle-thumb { transform: translateX(18px); }
+.enable-btn {
+  width: 100%; margin-top: 16px; padding: 14px;
+  background: var(--stock-bg); color: var(--stock);
+  border: 0.5px solid var(--stock-border); border-radius: 14px;
+  font-size: 15px; font-weight: 600; cursor: pointer;
+}
+
+/* ── STATS ── */
+.stats-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-bottom: 12px; }
+.stat-card {
+  background: var(--bg2); border: 0.5px solid var(--border);
+  border-radius: 14px; padding: 14px;
+}
+.stat-label { font-size: 11px; color: var(--muted); margin-bottom: 4px; }
+.stat-val { font-size: 26px; font-weight: 700; }
+.stat-sub { font-size: 11px; color: var(--muted); margin-top: 2px; }
+.streak-bar { display: flex; gap: 3px; margin-top: 10px; }
+.streak-dot { width: 16px; height: 16px; border-radius: 4px; background: var(--bg3); }
+.streak-dot.done { background: var(--stock); }
+
+/* ── INSTALL BANNER ── */
+#install-banner {
+  background: var(--ai-bg); border: 0.5px solid var(--ai-border);
+  border-radius: 14px; padding: 14px; margin-bottom: 12px; display: none;
+}
+.install-title { font-size: 14px; font-weight: 600; color: var(--ai); margin-bottom: 4px; }
+.install-steps { font-size: 12px; color: var(--muted); line-height: 1.8; }
+
+@keyframes pulse { 0%,100%{opacity:1} 50%{opacity:.5} }
+.current-pulse { animation: pulse 2s infinite; }
+</style>
+</head>
+<body>
+
+<div id="splash">
+  <h1>SHU 플랜</h1>
+  <p>90일 마스터 플랜 · 전업투자자의 길</p>
+  <div class="splash-bar"><div class="splash-fill"></div></div>
+</div>
+
+<div id="app" style="display:none">
+  <div id="header">
+    <div class="header-row">
+      <div>
+        <div class="header-title" id="header-title">오늘의 플랜</div>
+        <div class="header-sub" id="header-sub">로딩 중...</div>
+      </div>
+      <div class="notif-btn" onclick="openNotif()">
+        🔔<div class="notif-dot" id="notif-dot"></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="tab-row" id="tab-row">
+    <div class="tab t-today" onclick="showView('today')">오늘</div>
+    <div class="tab" onclick="showView('m1')">Month 1</div>
+    <div class="tab" onclick="showView('m2')">Month 2</div>
+    <div class="tab" onclick="showView('m3')">Month 3</div>
+    <div class="tab" onclick="showView('stats')">통계</div>
+  </div>
+
+  <div id="content"></div>
+</div>
+
+<div id="bottom-nav">
+  <div class="nav-item active" onclick="showView('today')">
+    <div class="nav-icon">📋</div><div>오늘</div>
+  </div>
+  <div class="nav-item" onclick="showView('calendar')">
+    <div class="nav-icon">📅</div><div>일정</div>
+  </div>
+  <div class="nav-item" onclick="showView('stats')">
+    <div class="nav-icon">📊</div><div>통계</div>
+  </div>
+  <div class="nav-item" onclick="showView('settings')">
+    <div class="nav-icon">⚙️</div><div>설정</div>
+  </div>
+</div>
+
+<div id="notif-panel" onclick="closeNotif(event)">
+  <div class="notif-sheet">
+    <div class="notif-handle"></div>
+    <div class="notif-title">🔔 알림 설정</div>
+
+    <div class="notif-row">
+      <div>
+        <div class="notif-label">매일 아침 알림</div>
+        <div class="notif-sub">06:00 — 오늘의 일과 시작</div>
+      </div>
+      <div class="toggle on" id="tog-morning" onclick="toggleNotif('morning')"><div class="toggle-thumb"></div></div>
+    </div>
+    <div class="notif-row">
+      <div>
+        <div class="notif-label">장 시작 알림</div>
+        <div class="notif-sub">09:00 — Hero HTS 장 시작</div>
+      </div>
+      <div class="toggle on" id="tog-market" onclick="toggleNotif('market')"><div class="toggle-thumb"></div></div>
+    </div>
+    <div class="notif-row">
+      <div>
+        <div class="notif-label">AI 공부 알림</div>
+        <div class="notif-sub">13:00 — LM Studio / Antigravity</div>
+      </div>
+      <div class="toggle on" id="tog-ai" onclick="toggleNotif('ai')"><div class="toggle-thumb"></div></div>
+    </div>
+    <div class="notif-row">
+      <div>
+        <div class="notif-label">장 마감 알림</div>
+        <div class="notif-sub">15:30 — 매매 일지 작성</div>
+      </div>
+      <div class="toggle on" id="tog-close" onclick="toggleNotif('close')"><div class="toggle-thumb"></div></div>
+    </div>
+    <div class="notif-row">
+      <div>
+        <div class="notif-label">건축 조사 알림</div>
+        <div class="notif-sub">15:30 — 건축 투자 조사</div>
+      </div>
+      <div class="toggle" id="tog-build" onclick="toggleNotif('build')"><div class="toggle-thumb"></div></div>
+    </div>
+    <div class="notif-row">
+      <div>
+        <div class="notif-label">저녁 복습 알림</div>
+        <div class="notif-sub">20:00 — Obsidian 복습</div>
+      </div>
+      <div class="toggle on" id="tog-evening" onclick="toggleNotif('evening')"><div class="toggle-thumb"></div></div>
+    </div>
+
+    <button class="enable-btn" onclick="requestNotifPermission()">✅ 알림 권한 허용하기</button>
+  </div>
+</div>
+
+<script>
+const START_DATE = new Date('2026-05-19');
+const PLAN = (function(){
+
+const s=(t,ti,d)=>({t,c:'s',ti,d});
+const p=(t,ti,d)=>({t,c:'p',ti,d});
+const a=(t,ti,d)=>({t,c:'a',ti,d});
+const r=(t,ti,d)=>({t,c:'r',ti,d});
+
+return [
+// ── MONTH 1 ──────────────────────────────────
+{dt:'2026-05-19',lb:'Hero HTS 첫 실행 & Vault 세팅',m:1,w:1,tags:['s','a'],blocks:[
+ r('06:00~07:00','모닝 루틴 & 90일 선언','이 플랜을 즐겨찾기 저장. kontan.co.id 북마크. 인니 경제 헤드라인 3개 읽기 습관 시작.'),
+ s('07:00~08:30','Hero HTS 첫 실행 — 화면 파악','Hero HTS 로그인(Kiwoom Sekuritas Indonesia). 메인 4개 영역 파악: ①시세판 ②차트 ③주문창 ④잔고/손익. BBCA 차트 열기. 레이아웃 "기본분석"으로 저장.'),
+ s('09:00~11:30','Hero HTS 차트 세팅 + IDX 구조 공부','BBCA 일봉 6개월. MA20 추가. 양봉=초록 음봉=빨강 설정. <b>IDX 공부:</b> BEI/OJK/T+2 결제/거래세 0.1% Obsidian 기록.'),
+ r('12:00~13:00','점심 & 공기식당','식당 운영 점검'),
+ a('13:00~14:30','Obsidian Vault 구조 완성','Vault "공부창고_2026". 폴더: 📁주식 📁HeroHTS 📁매매일지 📁부동산 📁AI실습 📁데일리노트. 오늘 배운 내용 "01_HeroHTS_기초" 노트 저장.'),
+ s('14:30~15:30','첫 페이퍼 트레이딩','매매일지 템플릿 Obsidian 생성. 컬럼: 날짜/종목/진입가/목표가/손절가/근거/결과. BBCA 가상 매수 첫 기록.'),
+ p('15:30~16:30','건축 조사 시작','Rumah.com·OLX.co.id "찌까랑 Ruko 임대" 10건 수집. 평균 임대가 기록.'),
+ a('20:00~21:00','저녁 — LM Studio Gemma4 첫 대화','LM Studio 실행 → Gemma4 로드. 첫 질문: "IDX 주식 입문자에게 가장 중요한 5가지를 한국어로 설명해줘". 답변 Obsidian 저장.')
+]},
+{dt:'2026-05-20',lb:'캔들차트 기초 & 양봉음봉',m:1,w:1,tags:['s','a'],blocks:[
+ r('06:00~07:00','뉴스 & 준비','kontan.co.id 헤드라인 3개. IHSG 전일 종가 메모.'),
+ s('07:00~08:30','캔들 구조 완전 이해','몸통(시가~종가), 위꼬리(고가), 아래꼬리(저가). 장대양봉=강한매수세, 장대음봉=강한매도세. <b>Hero HTS:</b> BBCA 일봉에서 장대양봉 3개·장대음봉 3개 날짜 메모.'),
+ s('09:00~11:30','Hero HTS 주문창 연습 (실주문 NO)','주문창 열기. BBCA 지정가 주문 화면. 수량/가격 입력법 파악. <b>절대 실주문 안 함.</b> 체결내역·미체결 조회 메뉴 위치 파악.'),
+ r('12:00~13:00','점심',''),
+ a('13:00~14:30','Gemma4 — 캔들 패턴 질문','LM Studio Gemma4: "IDX 캔들차트에서 가장 중요한 패턴 5가지를 한국어로". 답변 핵심만 Obsidian [[캔들차트]] 노트.'),
+ s('14:30~15:30','페이퍼 Day 2','어제 가상 BBCA 현재가 확인. 손익 계산. 매매일지 업데이트.'),
+ p('15:30~16:30','건축 데이터 20건 수집','OLX 면적·층수·임대가 20건. Obsidian 표로 정리.'),
+ a('20:00~21:00','Gemma4 추가 활용','"캔들 망치형 패턴의 매수 타이밍 기준을 구체적으로". 답변 Obsidian 업데이트.')
+]},
+{dt:'2026-05-21',lb:'캔들 반전 패턴 6종',m:1,w:1,tags:['s','a'],blocks:[
+ s('07:00~08:30','반전패턴 6종 학습','①망치(아래꼬리↑ 하락후반전) ②역망치(윗꼬리↑) ③도지(십자형 경고) ④유성(고점 하락) ⑤장악형(큰봉이 전날 감쌈) ⑥샛별(3봉 강한상승). <b>Hero HTS:</b> BMRI에서 망치형 3개 찾기.'),
+ s('09:00~11:30','페이퍼 — 패턴 기반 매매','규칙: "망치/샛별 발견 시만 가상매수". Hero HTS LQ-45 상위 10종목 스캔. 조건 충족 시 가상매수.'),
+ a('13:00~14:30','Obsidian 캔들 카드 노트','각 패턴을 개별 노트: [[망치형]] [[도지]] [[장악형]] 등. 패턴 설명 + 매수/매도 여부 + Hero HTS 실제 사례 날짜.'),
+ s('14:30~15:30','Hero HTS 다중 차트 설정','4분할: BBCA/BMRI/TLKM/IHSG. 레이아웃 "스크리닝용"으로 저장.'),
+ p('15:30~16:30','건축 PBG 인허가 조사','인도네시아 건축허가 PBG 절차, 소요기간, 비용 조사. Obsidian 기록.'),
+ a('20:00~21:00','저녁 복습','캔들 10패턴 Obsidian 정리 시작.')
+]},
+{dt:'2026-05-22',lb:'캔들 완성 + RSI 첫 추가',m:1,w:1,tags:['s','a'],blocks:[
+ s('07:00~08:30','나머지 4패턴 + Hero HTS RSI 추가','⑦석별(Evening Star) ⑧하락장악 ⑨십자도지변형 ⑩상승3법. <b>Hero HTS:</b> RSI(14) 추가. 70이상/30이하 수평선 설정.'),
+ s('09:00~11:30','RSI 활용 페이퍼 트레이딩','매매 규칙 v2: "캔들 반전 + RSI 30~50 시 매수". Hero HTS 스캔.'),
+ a('13:00~14:30','Gemma4 — RSI 다이버전스','Gemma4: "RSI 다이버전스 개념과 IDX 적용법 한국어로". Obsidian [[RSI]] 노트 생성.'),
+ s('14:30~15:30','Hero HTS 알림 설정 탐색','조건검색 또는 알림 기능 탐색. "RSI 30 이하 시 알림" 설정 시도.'),
+ p('15:30~16:30','건축 수익 시뮬레이션 초안','120억×15%=연18억 이자. 월 상환=원금2억+이자1.5억=3억. 최소 필요 임대면적 역산. Obsidian 표.'),
+ a('20:00~21:00','Ollama 첫 활용','Ollama 실행. 같은 질문을 LM Studio Gemma4와 Ollama 두 곳에 해보고 답변 비교.')
+]},
+{dt:'2026-05-23',lb:'Week 1 마무리 + 주간 리뷰',m:1,w:1,tags:['s','a','p'],blocks:[
+ s('07:00~08:30','MA 예습 — Hero HTS에 추가','MA5·MA20·MA60 추가. BBCA에서 골든크로스 2개 찾기.'),
+ s('09:00~11:30','Week 1 페이퍼 결산','5일 가상매매 집계. 총거래수, 수익률, 잘된판단/틀린판단. Obsidian "주간리뷰_W1".'),
+ a('13:00~14:30','Obsidian Graph View 확인','Ctrl+G. 연결된 노트 구조 확인. 고립 노트에 링크 추가.'),
+ s('14:30~15:30','Hero HTS MACD 추가','MACD(12,26,9) 추가. BBCA에서 골든크로스 2개 찾기.'),
+ p('15:30~16:30','건축 주간 정리 + 전문가 예약','수집 데이터 정리. 전문가 상담 1곳 예약 목표.'),
+ r('20:00~21:00','주간 리뷰 마무리','W1 소감 Obsidian. 다음 주 목표 3가지.')
+]},
+{dt:'2026-05-26',lb:'MA 크로스오버 전략',m:1,w:2,tags:['s','a'],blocks:[
+ s('07:00~08:30','MA 크로스오버 완성','골든크로스: MA5가 MA20 상향돌파=매수. MA20>MA60=중기상승 확인. Hero HTS: BBCA·BMRI·TLKM 6개월 골든크로스 시점과 이후 수익 확인.'),
+ s('09:00~11:30','Hero HTS 스캐너 탐색','조건검색 메뉴 탐색. "MA20 골든크로스" 조건 설정 시도. 가능하면 LQ-45 자동 스캔.'),
+ a('13:00~14:30','Antigravity 첫 실습','Antigravity 열기. AI 입력: "주식 매매일지를 저장하고 수익률 자동 계산하는 앱. 입력: 날짜/종목/진입가/청산가/수량. 출력: 수익금액, 수익률%". 생성 코드 확인.'),
+ s('14:30~15:30','페이퍼 — MA 기반 매매','규칙 v3: 캔들반전+MA20위+RSI 30~60. 조건 충족 종목 가상매수.'),
+ p('15:30~16:30','1차 전문가 상담','에이전트 상담. ①임대시세 ②공실률 ③향후전망. 결과 Obsidian 기록.'),
+ a('20:00~21:00','저녁 복습','MA 전략 노트. [[MA크로스오버]]→[[RSI]]→[[캔들차트]] 링크.')
+]},
+{dt:'2026-05-27',lb:'볼린저밴드 + Hero 레이아웃 완성',m:1,w:2,tags:['s','a'],blocks:[
+ s('07:00~08:30','볼린저밴드','BB=MA20±2표준편차. 하단터치+캔들반전+RSI30이하=강한매수. 스퀴즈=큰움직임임박. Hero HTS: BB 추가(20,2). BBCA 하단터치 반등 5개 확인.'),
+ s('09:00~11:30','4지표 통합 레이아웃 저장','캔들+MA5·20·60 + BB + RSI(14) + MACD 동시 표시. 레이아웃 "SHU_분석용"으로 저장. 앞으로 모든 종목 이 레이아웃.'),
+ a('13:00~14:30','Antigravity — 매매일지 앱 완성','어제 코드 이어서. AI: "방금 코드를 브라우저에서 실행 가능한 HTML 파일로". 생성 HTML 브라우저 열기. 실제로 데이터 입력 테스트.'),
+ s('14:30~15:30','페이퍼 — 볼린저 활용','오늘 스캔: 볼린저 하단 근처+RSI35이하+망치형. 조건 충족 가상매수.'),
+ p('15:30~16:30','Bank Indonesia 금리 조사','bi.go.id 기준금리 확인. 상업대출금리 조사. 15% 이자율 대비 은행 대출 가능성.'),
+ a('20:00~21:00','볼린저밴드 노트','[[BB]]→[[RSI]]→[[MA]] 연결.')
+]},
+{dt:'2026-05-28',lb:'거래량 분석 + 지지저항',m:1,w:2,tags:['s','a'],blocks:[
+ s('07:00~08:30','거래량 분석 핵심','주가상승+거래량증가=진짜상승. 주가상승+거래량감소=경계. 바닥대량거래=세력매집. Hero HTS: Volume 바 추가. BBCA 대량거래일 이후 주가 확인.'),
+ s('09:00~11:30','매매 규칙 v4 완성','5조건: ①캔들반전 ②MA20위 ③RSI 30~55 ④BB 하단~중간 ⑤거래량 평균이상. 4개 이상 충족 시 매수. LQ-45 전체 스캔.'),
+ a('13:00~14:30','Gemma4 — OBV 지표 학습','Gemma4: "OBV와 MFI 지표의 차이와 활용법을 한국어로". Hero HTS에서 OBV 추가 시도.'),
+ s('14:30~15:30','지지저항선 그리기 실습','Hero HTS 수평선 도구. BMRI 6개월 차트에 지지선3개·저항선3개 직접 그리기.'),
+ p('15:30~16:30','법무사 상담 예약','인도네시아 Notaris 연락처 수집. 상담 예약. 질문 목록: HGB 소유, 외국인 명의 구조.'),
+ a('20:00~21:00','매매 규칙 v4 Obsidian 완성','거래량 노트. 규칙 v4 최종본 저장.')
+]},
+{dt:'2026-05-29',lb:'추세선 + 실투자 최종 준비',m:1,w:2,tags:['s','a'],blocks:[
+ s('07:00~08:30','추세선 전략','상승추세선=저점 연결. 이 선 위에서 매수. 저항→지지 전환 원리. Hero HTS: 추세선 도구로 BBCA 3개월 상승추세선 그리기.'),
+ s('09:00~11:30','실투자 최종 준비','Kiwoom 계좌 잔고 확인. 원칙: ①총자금20%만 ②1종목5% ③손절-7% 절대준수. 내일 첫 실매수 위한 BBCA 분석 완성.'),
+ a('13:00~14:30','Antigravity — 손절계산기 추가','AI: "진입가와 손절% 입력 시 손절가와 최대 매수 수량 계산 기능 추가". 완성 후 BBCA 데이터로 테스트.'),
+ s('14:30~15:30','내일 매수 체크리스트 작성','BBCA 5조건 체크. 매수수량 계산(손절-7% 기준 최대손실로 역산). Obsidian 매매계획 노트.'),
+ p('15:30~16:30','건축 W2 정리','2주 데이터 정리. 임대시세 하한~상한 확정.'),
+ a('20:00~21:00','내일 매수 최종 확인','BBCA 마지막 확인. "왜 이 종목인가" 이유 3가지 기록.')
+]},
+{dt:'2026-05-30',lb:'Week 2 결산',m:1,w:2,tags:['s','a','p'],blocks:[
+ s('09:00~11:30','W2 페이퍼 결산','2주차 누적 성과. 규칙 v4 적용 후 개선도. 승률·평균수익·평균손실.'),
+ a('13:00~14:30','Obsidian + Gemma4 연동 복습','Smart Connections 플러그인 확인. Gemma4: "지금까지 배운 주식 핵심 5가지 요약". 결과 인덱스 노트 추가.'),
+ p('15:30~16:30','건축 W2','2주 데이터 종합.'),
+ r('20:00~21:00','주간 리뷰','W2 Obsidian 리뷰. W3 목표.')
+]},
+{dt:'2026-06-02',lb:'첫 실투자 — 역사적인 날',m:1,w:3,tags:['s'],blocks:[
+ s('07:00~08:30','매수 전 최종 분석','BBCA 5조건 체크: ①캔들반전 ②MA20위 ③RSI30~55 ④BB중간이상 ⑤거래량증가. 4개이상 OK=진행.'),
+ s('09:00~09:30','🎯 첫 실매수 — 지정가 주문','Hero HTS → BBCA → 지정가 주문. 소액 입력. 주문 제출. 체결 확인. Obsidian 매매일지: 날짜/종목/진입가/목표가/손절가/이유 기록.'),
+ s('09:30~11:30','첫 실투자 장중 모니터링','09:30·10:00·10:30·11:00·11:30 각 시점 가격 메모. 감정도 기록: 불안? 흥분? 어떤 충동?'),
+ a('13:00~14:30','매매일지 앱 — 첫 실거래 입력','Antigravity 앱에 첫 실거래 데이터 입력. 손절계산기로 실제 손절금액 확인.'),
+ s('14:30~15:30','장 마감 첫날 결산','종가 확인. 수익/손실 금액. 프로세스가 맞았는지 평가.'),
+ r('20:00~21:00','감정 일지','첫 실투자 소감 상세 기록. 잘한 것3·개선할 것3.')
+]},
+{dt:'2026-06-03',lb:'섹터 분석 + 2번째 종목 검토',m:1,w:3,tags:['s','a'],blocks:[
+ s('07:00~08:30','IDX 섹터 구조','금융(BBCA·BMRI·BBRI), 에너지(ADRO), 소비재(INDF), 통신(TLKM), 원자재(ANTM). 섹터 로테이션 개념. IDXFINANCE 지수 확인.'),
+ s('09:00~11:30','보유 포지션 관리 + BMRI 분석','BBCA 현황. BMRI 5조건+CANSLIM(C: EPS성장25%+) 분석.'),
+ a('13:00~14:30','Gemma4 — 금융섹터 분석','Gemma4: "IDX 금융섹터 투자 핵심 체크포인트 한국어로". Obsidian [[섹터분석_금융]] 저장.'),
+ p('15:30~16:30','건축 법무 상담 결과','법무사 결과 정리. HGB 소유구조 명확화.'),
+ a('20:00~21:00','섹터 노트 완성','[[섹터분석_금융]]→[[BBCA]]·[[BMRI]] 링크.')
+]},
+{dt:'2026-06-04',lb:'PER·PBR·ROE 기본적 분석',m:1,w:3,tags:['s','a'],blocks:[
+ s('07:00~08:30','재무지표 3종','PER=주가÷EPS(낮을수록 저평가). PBR=주가÷BPS(1이하=자산 대비 저평가). ROE=순이익÷자기자본(15%이상=우량). <b>실습:</b> idx.co.id BBCA 재무데이터→PER·PBR·ROE 직접 계산.'),
+ s('09:00~11:30','기본적+기술적 결합','BMRI: 기술적조건OK + PER합리적 + ROE15%이상 → 2번째 종목 실매수 결정.'),
+ a('13:00~14:30','Antigravity — IDX 데이터 수집','AI: "yfinance로 BBCA.JK·BMRI.JK 주가 가져와서 CSV 저장하는 파이썬 코드". 완성 코드 실행. 데이터 확인.'),
+ p('15:30~16:30','건축 단계개발 시나리오 초안','914m² 전체 vs 400m² 1단계 개발 비교표 초안.'),
+ a('20:00~21:00','PER/PBR/ROE 노트','기본적 분석 인덱스 노트 생성.')
+]},
+{dt:'2026-06-05',lb:'IDX 공시 활용 + CANSLIM 완성',m:1,w:3,tags:['s','a'],blocks:[
+ s('07:00~08:30','IDX 공시 활용법','idx.co.id Keterbukaan Informasi. 실적발표 캘린더. BBCA 분기 보고서→순이익 직접 확인. EPS 전분기 vs 현재 비교.'),
+ s('09:00~11:30','CANSLIM 7조건 적용','C=현재EPS+25%, A=3년연속, N=신제품/신고가, S=적은유통+거래량↑, L=업종1~2위, I=기관매수, M=IHSG상승추세. BBCA·BMRI·TLKM에 점수 매기기.'),
+ a('13:00~14:30','Gemma4 — 공시 해석','오늘 확인한 BBCA 실적 공시 내용 붙여넣기 후 Gemma4: "이 실적이 주가에 긍정/부정 분석". 내 판단과 비교.'),
+ p('15:30~16:30','건축 W3 진행','3주 조사 종합. GO/NO 체크리스트 업데이트.'),
+ a('20:00~21:00','공시 활용 노트','완성.')
+]},
+{dt:'2026-06-06',lb:'Week 3 결산',m:1,w:3,tags:['s','a','p'],blocks:[
+ s('09:00~11:30','W3 결산 + 포트폴리오 정리','실투자 현황. 페이퍼 누적. 목표비율: 금융40%+통신20%+소비재20%+현금20%.'),
+ a('13:00~14:30','Obsidian W3 정리','[[주식공부_인덱스]] 생성→모든 주식 노트 링크 모음.'),
+ p('15:30~16:30','건축 3주 종합','GO/NO 체크리스트 현황.'),
+ r('20:00~21:00','주간 리뷰','W3 리뷰. W4 목표.')
+]},
+{dt:'2026-06-09',lb:'CANSLIM 완성 + Antigravity RSI 자동화',m:1,w:4,tags:['s','a'],blocks:[
+ s('07:00~08:30','CANSLIM 완전 적용','7조건 체크리스트 완성. LQ-45 스크리닝. 5점이상 종목 리스트.'),
+ s('09:00~11:30','CANSLIM 기반 스캔','LQ-45 전 종목 CANSLIM 적용. 후보 3종목 선정.'),
+ a('13:00~14:30','Antigravity — RSI 자동 계산','AI: "BBCA.JK 데이터로 RSI 계산 후 RSI 30이하 날짜 자동 출력". 실행 확인. Hero HTS와 비교.'),
+ p('15:30~16:30','건축 법무 최종 정리','HGB 구조 명확화. Obsidian 법무노트 완성.'),
+ a('20:00~21:00','저녁 복습','CANSLIM 노트 완성.')
+]},
+{dt:'2026-06-10',lb:'3번째 종목 + 포트폴리오 완성',m:1,w:4,tags:['s','a'],blocks:[
+ s('07:00~08:30','3번째 종목 분석','TLKM 또는 INDF: CANSLIM 5점+ 기술적 4조건이상.'),
+ s('09:00~11:30','3번째 종목 실매수','Hero HTS → 지정가 주문. 포트폴리오: BBCA+BMRI/TLKM+현금20%. Obsidian 기록.'),
+ a('13:00~14:30','Antigravity — MACD 신호 감지','MACD 골든크로스 날짜 자동 추출 코드. Hero HTS 시각과 비교.'),
+ p('15:30~16:30','건축 W4','단계개발 시나리오 최종 비교표.'),
+ a('20:00~21:00','저녁 복습','포트폴리오 현황 노트 업데이트.')
+]},
+{dt:'2026-06-11',lb:'리스크 관리 + 포지션 사이징',m:1,w:4,tags:['s','a'],blocks:[
+ s('07:00~08:30','포지션 사이징 공식','총자금1~2%만 리스크. 500만원×1%=5만원. 손절-7% → 매수금액=5만÷7%=71만. Hero HTS: 3종목 손절 알림 -7% 설정.'),
+ s('09:00~11:30','포트폴리오 첫 주간 점검','3종목 수익률 비교. IHSG 대비 성과 비교.'),
+ a('13:00~14:30','Gemma4 — 리스크 관리','Gemma4: "포트폴리오 베타·상관관계·분산효과 초보자 설명". Obsidian [[리스크관리]] 노트.'),
+ a('20:00~21:00','리스크 관리 노트','최종 정리.')
+]},
+{dt:'2026-06-12',lb:'심리 관리 + FOMO 극복',m:1,w:4,tags:['s','a'],blocks:[
+ s('07:00~08:30','투자 심리 4가지 함정','①FOMO(급등 추격) ②패닉손절 ③손실회피 ④확증편향. 내가 어떤 함정에 빠진 적 있는가 점검.'),
+ s('09:00~11:30','감정 매매 점검','지금까지 모든 매매 중 감정적 결정 골라내기. Obsidian "감정매매반성록" 작성.'),
+ a('13:00~14:30','Antigravity — 포트폴리오 추적기','3종목 현재가 자동 조회 후 총 수익률 계산 앱. yfinance 활용. 매일 실행.'),
+ a('20:00~21:00','심리 노트','내 매매규칙 어겼을 때 패널티 규칙 설정.')
+]},
+{dt:'2026-06-13',lb:'Month 1 완전 결산',m:1,w:4,tags:['s','a','p'],blocks:[
+ s('09:00~11:30','M1 최종 결산','페이퍼 4주 수익률·승률·MDD. 실투자 성과. 배운 것 전체 목록. Obsidian "월간리뷰_M1".'),
+ a('13:00~14:30','M1 AI 성과 정리','만든 것: 매매일지앱·손절계산기·RSI자동계산·MACD신호·포트폴리오추적기. "AI툴_목록" 노트.'),
+ p('15:30~16:30','건축 M1 결산','4주 조사 종합 리포트. M2 목표: 사전임차인 접촉·금융재설계.'),
+ r('20:00~21:00','M1 마무리','정말 수고했습니다! M2 목표 3가지 선언.')
+]},
+// ── MONTH 2 ──────────────────────────────────
+{dt:'2026-06-16',lb:'피보나치 되돌림 완전 적용',m:2,w:5,tags:['s','a'],blocks:[
+ s('07:00~08:30','피보나치 이론','비율: 23.6%/38.2%/50%/61.8%/78.6%. 상승후 조정: 38.2~61.8% 지지 자주 발생. Hero HTS: 피보나치 도구로 BBCA 최근 상승 구간 적용. 38.2% 지지 확인.'),
+ s('09:00~11:30','피보나치 기반 목표가 재설정','보유 3종목에 피보나치 적용. 다음 저항 레벨을 목표가로 재설정.'),
+ a('13:00~14:30','Antigravity — 피보나치 자동 계산','AI: "최고점·최저점 입력 시 피보나치 레벨 자동 계산 도구". Hero HTS 차트와 비교.'),
+ p('15:30~16:30','사전 임차인 탐색','찌까랑 한인회에 "2년 후 개업 예정 상가" 관심자 비공식 타진.'),
+ a('20:00~21:00','저녁 복습','피보나치 노트. [[피보나치]]→[[지지저항]] 링크.')
+]},
+{dt:'2026-06-17',lb:'멀티타임프레임(MTF) 전략',m:2,w:5,tags:['s','a'],blocks:[
+ s('07:00~08:30','MTF 완전 이해','일봉→추세 / 4시간봉→방향 / 1시간봉→진입. Hero HTS: 3 타임프레임 동시 열기. 모두 같은 방향=강한 신호.'),
+ s('09:00~11:30','MTF 기반 매매 실습','일봉상승+4시간봉눌림+1시간봉반전 = 스윙 매수. 오늘 조건 충족 종목 찾기.'),
+ a('13:00~14:30','Ollama — 차트 패턴 검증','Ollama 실행. 오늘 발견 패턴 텍스트로 설명 후 질문. LM Studio Gemma4 답변과 비교.'),
+ p('15:30~16:30','건축 2차 전문가 상담','"최근 1년 찌까랑 임대시장 변화" 질문. 결과 Obsidian.'),
+ a('20:00~21:00','MTF 전략 노트','Hero HTS MTF 레이아웃 저장.')
+]},
+{dt:'2026-06-18',lb:'하모닉 패턴 + 종합 분석 리포트 자동화',m:2,w:5,tags:['s','a'],blocks:[
+ s('07:00~08:30','하모닉 패턴 기초','Gartley/Butterfly/Bat/Crab. 피보나치 비율 조합. D포인트에서 강한 반전. Hero HTS에서 패턴 지표 탐색.'),
+ s('09:00~11:30','하모닉 + 기존전략 통합','D포인트+RSI과매도+BB하단=최고급 매수신호. LQ-45 스캔.'),
+ a('13:00~14:30','Antigravity — 종합분석 리포트','AI: "종목 코드 입력 시 MA·RSI·MACD·BB·피보나치 계산 후 매수/매도 신호 요약 리포트 출력". BBCA로 테스트.'),
+ p('15:30~16:30','건축 — 법무 최종 정리','법무사 결과 최종. HGB 구조 확정.'),
+ a('20:00~21:00','하모닉 노트','패턴 목록 업데이트.')
+]},
+{dt:'2026-06-19',lb:'실전 스윙 + 트레일링 스탑',m:2,w:5,tags:['s','a'],blocks:[
+ s('07:00~08:30','트레일링 스탑 전략','+5% 달성 시 손절을 +2%로 이동. Hero HTS: 트레일링 스탑 기능 확인. 보유 종목 적용.'),
+ s('09:00~11:30','포트폴리오 M2 중간 점검','3종목 수익률. 가장 강한 종목 비중 확대 검토. 약한 종목 손절 여부.'),
+ a('13:00~14:30','Antigravity — 알림 시스템','RSI 30이하 또는 MA 골든크로스 시 PC 알림 기능. 완성 후 테스트.'),
+ p('15:30~16:30','건축 W5','사전임차인 접촉 결과. 은행 대출 조건 조사 계획.'),
+ a('20:00~21:00','트레일링 스탑 노트','M2 중간 수익률 기록.')
+]},
+{dt:'2026-06-20',lb:'Week 5 결산',m:2,w:5,tags:['s','a','p'],blocks:[
+ s('09:00~11:30','W5 결산','피보나치·MTF 정확도 개선. 누적 실투자 수익률.'),
+ a('13:00~14:30','W5 AI 성과','종합분석 리포트 재테스트.'),
+ p('15:30~16:30','건축 W5','은행 대출 조건 초안.'),
+ r('20:00~21:00','주간 리뷰','W5 리뷰. W6 목표.')
+]},
+{dt:'2026-06-23',lb:'OBV·MFI 고급 거래량 + n8n 시작',m:2,w:6,tags:['s','a'],blocks:[
+ s('07:00~08:30','OBV + MFI 완전 이해','OBV 상승+주가 횡보=상승예고. MFI: RSI의 거래량 버전. Hero HTS: OBV 추가. BBCA 다이버전스 확인.'),
+ s('09:00~11:30','OBV 기반 조기 발굴','LQ-45 중 OBV상승+주가횡보 종목 스캔. 포트폴리오 후보 등록.'),
+ a('13:00~14:30','n8n 워크플로우 시작','n8n 설치(localhost:5678). 첫 워크플로우: "매일 09:00 자동으로 IDX 데이터 수집→RSI/OBV 계산→조건충족 종목→텍스트 파일 저장". 테스트.'),
+ p('15:30~16:30','건축 — 은행 대출 금리 조사','BNI·BRI·Mandiri 상업용 부동산 대출금리. 15% 대비 은행 가능성.'),
+ a('20:00~21:00','OBV 노트','완성.')
+]},
+{dt:'2026-06-24',lb:'스토캐스틱 + ADX + n8n 완성',m:2,w:6,tags:['s','a'],blocks:[
+ s('07:00~08:30','스토캐스틱 + ADX','스토캐스틱: K선>D선 상향돌파=매수. ADX25이상=강한추세. Hero HTS: 두 지표 추가.'),
+ s('09:00~11:30','7지표 통합 분석','MA+BB+RSI+MACD+OBV+스토캐스틱+ADX. BBCA 전환점에서 몇 개 동시 신호? 분석.'),
+ a('13:00~14:30','n8n 워크플로우 완성','어제 시작한 n8n 완성. 매일 08:30에 분석결과 텍스트 파일 생성 확인.'),
+ p('15:30~16:30','건축 — 단계개발 비교표','전체 914m² vs 400m² 1단계: 비용·수익·리스크 최종 비교.'),
+ a('20:00~21:00','7지표 통합 노트','완성.')
+]},
+{dt:'2026-06-25',lb:'Ichimoku Cloud',m:2,w:6,tags:['s','a'],blocks:[
+ s('07:00~08:30','일목균형표 기초','구름=지지저항. 전환선(9일)=단기. 기준선(26일)=중기. 전환>기준+주가>구름위=강한상승. Hero HTS: Ichimoku 추가. BBCA 구름 돌파 확인.'),
+ s('09:00~11:30','Ichimoku 스캔','LQ-45 중 주가>구름위+전환>기준 종목 찾기.'),
+ a('13:00~14:30','Gemma4 — Ichimoku 심화','Gemma4: "일목균형표 IDX 적용 시 가장 중요한 2가지 신호". Obsidian [[Ichimoku]] 노트.'),
+ p('15:30~16:30','건축 — F&B 직영 vs 임대 비교','공기보울 직영 수익 vs 임대 수익 장단점 비교표.'),
+ a('20:00~21:00','Ichimoku 노트','지표 총목록 업데이트.')
+]},
+{dt:'2026-06-26',lb:'나만의 매매 시스템 초안',m:2,w:6,tags:['s','a'],blocks:[
+ s('07:00~08:30','매매 매뉴얼 초안 작성','①종목선정기준(CANSLIM) ②진입조건(지표충족수) ③목표가(피보나치) ④손절(-7%) ⑤포지션크기(1~2%리스크) ⑥재매수기준 ⑦절대금지목록.'),
+ s('09:00~11:30','지난 2개월 매매 재평가','새 시스템으로 모든 매매 재평가. 시스템대로 했으면 더 좋았는가?'),
+ a('13:00~14:30','Antigravity — 체크리스트 앱','AI: "7가지 조건 체크하는 인터랙티브 체크리스트 웹앱". 완성 후 실제 분석에 사용.'),
+ a('20:00~21:00','매매 매뉴얼 초안 Obsidian 저장','내일 최종본 완성 예고.')
+]},
+{dt:'2026-06-27',lb:'매매 매뉴얼 완성 + W6 결산',m:2,w:6,tags:['s','a','p'],blocks:[
+ s('09:00~11:30','매매 매뉴얼 최종본','어제 초안 보완. Obsidian 저장 + 출력 후 책상 부착.'),
+ a('13:00~14:30','n8n + AI 성과 W6','n8n 자동화·Antigravity 앱 목록·Obsidian 현황 정리.'),
+ p('15:30~16:30','건축 W6','재무구조 재설계안 작성.'),
+ r('20:00~21:00','주간 리뷰','W6 리뷰. W7 목표.')
+]},
+{dt:'2026-06-30',lb:'매크로 분석 + 외국인 수급',m:2,w:7,tags:['s','a'],blocks:[
+ s('07:00~08:30','인니 매크로 3요소','①BI 금리(인하→주식상승) ②IDR/USD 환율(루피아약세→수출기업유리) ③원자재(석탄·니켈). bi.go.id 매주 월요일 금리 확인 습관.'),
+ s('09:00~11:30','매크로+섹터 연동','현재 BI 금리 방향→유리한 섹터→해당 섹터 최강 종목. Hero HTS 섹터 지수 확인.'),
+ a('13:00~14:30','n8n — 매크로 뉴스 자동 수집','kontan.co.id RSS에서 "Bank Indonesia·IDR·IHSG" 키워드 뉴스 자동 필터링→매일 텍스트 파일. 테스트.'),
+ p('15:30~16:30','건축 3차 전문가 상담','건축사 상담. 예상 건축비 확인.'),
+ a('20:00~21:00','매크로 노트','[[매크로]]→[[섹터분석]] 링크.')
+]},
+{dt:'2026-07-01',lb:'외국인·기관 수급 분석',m:2,w:7,tags:['s','a'],blocks:[
+ s('07:00~08:30','외국인 순매수 추적','IDX 외국인 Net Foreign Buy 확인법. idx.co.id 또는 RTI Business 앱. 외국인매수=CANSLIM I조건. Hero HTS 외국인 데이터 메뉴 탐색.'),
+ s('09:00~11:30','외국인 매수 종목 스캔','오늘 외국인 순매수 상위 5종목. 기술적 조건도 충족하는지 분석.'),
+ a('13:00~14:30','Antigravity — 수급 분석 추가','종합분석 리포트에 외국인 순매수 컬럼 추가.'),
+ a('20:00~21:00','수급 분석 노트','완성.')
+]},
+{dt:'2026-07-02',lb:'배당주 + ETF 전략',m:2,w:7,tags:['s','a'],blocks:[
+ s('07:00~08:30','배당주 전략','IDX 고배당: BBCA·BBRI·TLKM. 배당수익률=연간배당÷주가. 배당락일 전후 주가 패턴. 단기매매+배당수익 복합전략.'),
+ s('09:00~11:30','ETF + 배당 캘린더','LQ-45 ETF 확인. 배당지급일 Obsidian "배당캘린더" 노트.'),
+ a('13:00~14:30','Antigravity — 배당수익률 자동 계산','종목코드 입력 시 배당수익률 자동 계산 기능 추가.'),
+ a('20:00~21:00','배당+ETF 노트','완성.')
+]},
+{dt:'2026-07-03',lb:'심리 고도화 + 실전 강화',m:2,w:7,tags:['s'],blocks:[
+ s('07:00~08:30','고급 심리 관리','켈리 기준(Kelly Criterion): 최적 베팅 사이즈 공식. 연속 손실 시 복구 전략. 드로다운(DD) 관리.'),
+ s('09:00~11:30','매매 시스템 중간 검증','지난 3주 매뉴얼 준수율 계산. 어긴 횟수와 결과 분석.'),
+ p('15:30~16:30','건축 W7 정리','건축사 결과+은행대출 가능성+사전임차인 종합.'),
+ a('20:00~21:00','심리 노트','고급 리스크관리 노트 완성.')
+]},
+{dt:'2026-07-04',lb:'Week 7 결산',m:2,w:7,tags:['s','a','p'],blocks:[
+ s('09:00~11:30','W7 매매성과','매크로 분석 연동 효과. 누적 M2 수익률.'),
+ a('13:00~14:30','자동화 전체 점검','n8n 전체 워크플로우 정상 작동. Antigravity 앱 전체 테스트.'),
+ p('15:30~16:30','건축 W7','종합 현황.'),
+ r('20:00~21:00','주간 리뷰','W7 리뷰. W8 목표.')
+]},
+{dt:'2026-07-07',lb:'트레이딩 시스템 완성',m:2,w:8,tags:['s','a'],blocks:[
+ s('07:00~08:30','매매 매뉴얼 최종 업데이트','2개월 피드백 반영. "실패 패턴" 명시: 내가 가장 많이 실수한 상황 3가지와 대응법.'),
+ s('09:00~11:30','시스템 트레이딩 실전','매매 전 반드시 체크리스트 앱 실행. 조건 미충족 시 절대 진입 안 함.'),
+ a('13:00~14:30','n8n 완전 자동화 파이프라인','매일 08:30→데이터수집→RSI/MACD/OBV 계산→조건충족 종목→Obsidian Daily Note 자동 추가. 1주일 테스트 완료.'),
+ p('15:30~16:30','건축 예비 결정','GO 조건 체크리스트 현재 달성률. 마지막 확인 계획.'),
+ a('20:00~21:00','트레이딩 시스템 최종본 저장','Obsidian.')
+]},
+{dt:'2026-07-08',lb:'IPO 분석 + M2 종합 점검',m:2,w:8,tags:['s','a'],blocks:[
+ s('07:00~08:30','IDX IPO 분석','IDX 신규상장 일정(idx.co.id). Kiwoom에서 청약 가능한지 확인. 체크리스트: 업종성장성·EPS성장률·공모가적정성·주관사신뢰도.'),
+ s('09:00~11:30','포트폴리오 정기 점검','손절 필요 종목? 비중 조정? 매뉴얼대로 결정.'),
+ a('13:00~14:30','Obsidian M2 정리','노트 전체 리뷰. 노트 수 목표: 100개 이상.'),
+ a('20:00~21:00','IPO 노트 완성','완성.')
+]},
+{dt:'2026-07-09',lb:'M2 종합 성과 분석',m:2,w:8,tags:['s','a','p'],blocks:[
+ s('09:00~11:30','M2 실투자 성과','수익률·승률·MDD·평균보유기간. 성공 vs 실패 패턴. 핵심 교훈 3가지.'),
+ a('13:00~14:30','M2 AI 성과','모든 도구: 매매일지·손절계산기·RSI·MACD·피보나치·종합리포트·체크리스트·n8n·배당계산기. 전부 정상 작동 확인.'),
+ p('15:30~16:30','건축 M2 결산','2개월 조사 종합보고서. GO/NO 예비 판단.'),
+ a('20:00~21:00','M2 Obsidian 월간리뷰','완성.')
+]},
+{dt:'2026-07-10',lb:'전업투자자 하루 루틴 완성',m:2,w:8,tags:['s','a'],blocks:[
+ s('07:00~08:30','전업 루틴 최종 확정','07:00 n8n브리핑확인→09:00 장시작→12:00 중간점검→15:30 마감분석→저녁 내일준비. 각 시간 구체적 행동 목록.'),
+ s('09:00~11:30','루틴 시뮬레이션','오늘 전업투자자처럼 매 시간 계획된 행동만 수행. 결과 Obsidian.'),
+ a('13:00~14:30','Antigravity — 일간 브리핑 자동화','AI: "매일 07:00에 오늘 시장예측·관심종목·매크로 요약 출력하는 스크립트". n8n 연결.'),
+ a('20:00~21:00','전업 루틴 최종 확정본','Obsidian 저장.')
+]},
+{dt:'2026-07-11',lb:'Month 2 완전 결산',m:2,w:8,tags:['s','a','p'],blocks:[
+ s('09:00~11:30','M2 완전 결산','2개월 총 성과. 가장 많이 성장한 부분. M3 집중 약점.'),
+ a('13:00~14:30','M2 AI/자동화 완전 정리','모든 도구 최종 점검. Obsidian 노트 수 확인.'),
+ p('15:30~16:30','건축 M2 마무리','M3 건축 목표: 최종 GO/NO 결정.'),
+ r('20:00~21:00','M2 마무리','2개월 수고! M3 3가지 목표 선언.')
+]},
+// ── MONTH 3 ──────────────────────────────────
+{dt:'2026-07-21',lb:'분봉 차트 완전 습득',m:3,w:9,tags:['s','a'],blocks:[
+ s('07:00~07:30','n8n 일간 브리핑 확인','자동 생성 브리핑 파일 열기. 오늘 관심 종목·매크로 요약. 이것이 전업투자자의 첫 업무.'),
+ s('07:30~08:30','분봉 차트 전략','Hero HTS: 1분/5분/15분/1시간/4시간/일봉 전환 완전 숙달. 전략: 일봉→추세/4시간→방향/1시간→진입.'),
+ s('09:00~11:30','분봉 기반 스윙 진입','오늘 1시간봉 눌림목. 일봉 상승추세 확인 후 1시간봉 반전 캔들 시 진입.'),
+ a('13:00~14:30','Antigravity — 브리핑 고도화','기존 브리핑에 추가: "어제 매매결과 요약"+"오늘 손절 주의종목" 자동 포함.'),
+ p('15:30~16:30','건축 최종결정 체크리스트','GO조건: ①사전임차인50% ②이자율12%이하 ③건축비확정 ④인허가기간 ⑤법무완료. 현재 상태 업데이트.'),
+ a('20:00~21:00','분봉 전략 노트','완성.')
+]},
+{dt:'2026-07-22',lb:'스캘핑 실험 + 스타일 결정',m:3,w:9,tags:['s','a'],blocks:[
+ s('07:00~08:30','스캘핑 이론','5~30분 보유. 목표+0.3~1%. 수수료 계산: Kiwoom 수수료율 확인 후 손익분기점.'),
+ s('09:00~11:30','스캘핑 vs 스윙 페이퍼 실험','오늘만 스캘핑 방식으로 페이퍼 매매. BBCA 5분봉. 목표+0.5% 손절-0.3%. 5회 진행 후 스윙과 비교.'),
+ a('13:00~14:30','Gemma4 — 스타일 조언','Gemma4: "초보 투자자에게 스캘핑vs스윙 중 어느 것이 적합하고 IDX 환경에서 현실적 수익률은?". 비교 노트.'),
+ p('15:30~16:30','건축 사전 임차인 최종 확인','모든 후보 최종 의향. MOU 가능 여부 문의.'),
+ a('20:00~21:00','스타일 최종 결정','오늘 실험 결과로 "나는 스윙 트레이더" 결정. 이유 Obsidian.')
+]},
+{dt:'2026-07-23',lb:'하락장 대응 + IHSG 경보 시스템',m:3,w:9,tags:['s','a'],blocks:[
+ s('07:00~08:30','하락장 대응 전략','공매도 개념만 이해. 대신: ①현금비율↑ ②방어주(소비재·통신)↑ ③IHSG MA60 이탈 시 포지션 50% 현금화 규칙.'),
+ s('09:00~11:30','포트폴리오 M3 중간 점검','4번째 종목 추가 검토. CANSLIM+기술적+IHSG추세 확인.'),
+ a('13:00~14:30','n8n — IHSG 하락 경보 시스템','n8n 조건 추가: "IHSG 전일대비 -2% 이상 하락 시 경고 알림 텍스트 생성". 과거 데이터로 테스트.'),
+ a('20:00~21:00','하락장 대응 노트','IHSG 경보 시스템 작동 확인.')
+]},
+{dt:'2026-07-24',lb:'파생상품 개요 + M3 포트폴리오',m:3,w:9,tags:['s','a'],blocks:[
+ s('07:00~08:30','IDX 파생상품 개요','LQ-45 Futures·콜풋옵션 존재. <b>초보는 직접 투자 금지.</b> 개념만 파악. 1년 후 학습 계획.'),
+ s('09:00~11:30','포트폴리오 M3 중간 점검','4번째 종목 확정 또는 현금 비율 상향.'),
+ a('13:00~14:30','Obsidian M3 지식 체계','3개월 모든 노트 전체 리뷰. 부족 영역 보완.'),
+ a('20:00~21:00','파생상품 개요 노트','내년 학습 계획 메모.')
+]},
+{dt:'2026-07-25',lb:'Week 9 결산',m:3,w:9,tags:['s','a','p'],blocks:[
+ s('09:00~11:30','W9 + M3 중간 점검','분봉 매매 개선도. 누적 3개월 수익률 중간 계산.'),
+ a('13:00~14:30','AI 시스템 W9 점검','n8n 전체 확인. Antigravity 앱 테스트. Obsidian 노트 수.'),
+ p('15:30~16:30','건축 W9','사전임차인 현황. 미결 사항 정리.'),
+ r('20:00~21:00','주간 리뷰','W9 리뷰. W10 목표.')
+]},
+{dt:'2026-07-28',lb:'엘리엇 파동 + AI 에이전트 3번째',m:3,w:10,tags:['s','a'],blocks:[
+ s('07:00~08:30','엘리엇 파동 이론','5파동상승+3파동하락. 1파:초기 3파:가장강함(절대로 가장짧으면 안됨) 5파:마지막. Hero HTS: BBCA 2년 차트로 파동 세기 연습.'),
+ s('09:00~11:30','IHSG 현재 파동 위치','IHSG 파동 위치 추정. 3파 or 5파? 이에 따른 전략.'),
+ a('13:00~14:30','Antigravity — AI 에이전트 3번째: 공기식당 매출 분석기','AI: "월별 매출 입력 시 전월대비 증감률·계절성·베스트메뉴 TOP3 분석 앱". 실제 공기식당 데이터 입력 테스트. <b>AI 에이전트 3개 완성!</b>'),
+ p('15:30~16:30','건축 최종결정 D-2주','체크리스트 YES/NO 최종 표시.'),
+ a('20:00~21:00','엘리엇 파동 노트','AI 에이전트 3개 완성 기념 기록.')
+]},
+{dt:'2026-07-29',lb:'공기식당 AI 연동 + 백테스트 준비',m:3,w:10,tags:['s','a','p'],blocks:[
+ s('07:00~08:30','식당 AI 분석 결과 적용','공기식당 매출 분석기 결과: 수익성 높은 메뉴·부진 원인·개선 방향. Obsidian 식당 폴더 저장.'),
+ s('09:00~11:30','포트폴리오 최종 조정','3개월 누적 성과 기반 재조정. 수익 실현 여부.'),
+ a('13:00~14:30','n8n + Obsidian 완전 연동','n8n 최종: 매일 08:30→분석결과→Obsidian Daily Note 자동 생성. 매일 아침 Obsidian 열면 분석이 이미 준비됨.'),
+ p('15:30~16:30','건축 은행 대출 최종 비교','연15% vs 은행대출 최종 비교표.'),
+ a('20:00~21:00','자동화 시스템 최종 점검','완성.')
+]},
+{dt:'2026-07-30',lb:'3개월 종합 백테스트',m:3,w:10,tags:['s','a'],blocks:[
+ s('07:00~08:30','백테스트 방법론','과거 데이터로 내 시스템 효과 검증. 6개월 차트에서 신호 발생 시점 모두 찾아 가상 수익률 계산.'),
+ s('09:00~11:30','BBCA 3개월 백테스트','MA골든크로스+RSI30이하 동시 조건 적용. 총거래수·수익률·승률 계산.'),
+ a('13:00~14:30','Antigravity — 백테스트 자동화','AI: "MA골든크로스+RSI30이하 매수·손절-7% 매도 백테스트 코드". 결과 분석.'),
+ p('15:30~16:30','건축 최종결정 D-1주','결정 날짜 확정: 8/4(월).'),
+ a('20:00~21:00','백테스트 결과 분석 노트','완성.')
+]},
+{dt:'2026-07-31',lb:'시스템 최종 검증',m:3,w:10,tags:['s','a'],blocks:[
+ s('07:00~08:30','백테스트 결과 분석','승률·수익손실비율·최대연속손실. 강점과 약점 파악. 보완 방안.'),
+ s('09:00~11:30','최적화 시스템 실전 매매','백테스트에서 효과 확인된 조건으로만 오늘 매매.'),
+ a('13:00~14:30','Obsidian 3개월 지식 최종 정리','전체 노트 리뷰. Graph View 최종 확인. "지식맵_완성" 스크린샷 저장.'),
+ a('20:00~21:00','시스템 최종 버전 저장','Obsidian.')
+]},
+{dt:'2026-08-01',lb:'Week 10 결산',m:3,w:10,tags:['s','a','p'],blocks:[
+ s('09:00~11:30','W10 + 누적 M3 성과','3개월 총 누적 수익률 중간 집계.'),
+ a('13:00~14:30','AI 에이전트 3개 최종 상태','①IDX 분석 자동화 ②뉴스 필터링 ③식당 매출 분석기. 사용 가이드 Obsidian.'),
+ p('15:30~16:30','건축 최종결정 예고','8/4 준비 완료.'),
+ r('20:00~21:00','주간 리뷰','W10 리뷰. W11 목표.')
+]},
+{dt:'2026-08-04',lb:'🏗️ 건축 최종 GO/NO 결정의 날',m:3,w:11,tags:['s','p','a'],blocks:[
+ s('07:00~08:30','오전 루틴 — n8n 브리핑','매일 루틴대로. 오늘 주목 종목 파악.'),
+ s('09:00~11:30','포트폴리오 월요일 정기 점검','모든 보유 종목이 매매 매뉴얼 기준에 맞는지 확인.'),
+ p('13:00~15:00','🔥 건축 최종 GO/NO 결정','5개 GO 조건 최종 카운트. 4개이상=GO. 결정 이유 Obsidian에 상세 기록.'),
+ a('15:30~16:30','결정 후 다음 단계 계획','GO: 착공준비·임차인계약·인허가 90일 계획. NO: 다른 투자처 검토 계획.'),
+ r('20:00~21:00','큰 결정 소감','감정과 이유 기록. 이 날의 기록은 반드시 도움이 됩니다.')
+]},
+{dt:'2026-08-10',lb:'W11 — 90일 총결산 준비',m:3,w:11,tags:['s','a','p'],blocks:[
+ s('07:00~08:30','90일 학습 총정리','Day 1~84 Obsidian 전체 노트 훑기. "처음에 몰랐던 것 중 가장 중요한 깨달음 5가지".'),
+ s('09:00~11:30','3개월 실투자 공식 성과','총거래수·수익거래·손실거래·총수익률·최고수익·최악손실. Obsidian 최종 성과 노트.'),
+ a('13:00~14:30','AI 시스템 90일 성과','자동화로 절약한 시간. 세 에이전트의 실제 도움. 4개월차 AI 목표.'),
+ p('15:30~16:30','건축 다음 단계','GO/NO 결정에 따른 다음 90일 계획.'),
+ r('20:00~21:00','90일 후기 작성','Obsidian: 5/19일과 지금 비교. 성장 기록.')
+]},
+{dt:'2026-08-16',lb:'🎉 Day 90 — 완주의 날',m:3,w:12,tags:['s','a','p'],blocks:[
+ r('07:00~08:30','마지막 날 — 루틴 그대로','n8n 브리핑 확인. 오늘도 평소와 똑같이. 전업투자자는 매일이 중요합니다.'),
+ s('09:00~11:30','Day 90 최종 포트폴리오 스냅샷','저장. 90일 통계 최종 업데이트.'),
+ a('13:00~14:30','AI 에이전트 최종 문서화','세 에이전트 사용 가이드 완성. 다음 사람에게 설명 가능할 만큼 상세히.'),
+ s('15:30~16:30','다음 90일 계획 수립','Day 91~180 목표: ①수익률 목표 ②새 전략 학습 ③AI 고도화. 월별 구체적 목표.'),
+ r('20:00~21:00','🏆 90일 완주 축하!','Obsidian에 "나는 이제 다르다" 선언문 작성. 다음 90일 플랜 준비.')
+]}
+];
+})();
+
+// ── STORAGE ──
+function save(k,v){try{localStorage.setItem(k,JSON.stringify(v));}catch(e){}}
+function load(k,def){try{const v=localStorage.getItem(k);return v?JSON.parse(v):def;}catch(e){return def;}}
+
+const done = load('done',{});
+const notifSettings = load('notif',{morning:true,market:true,ai:true,close:true,build:false,evening:true});
+let notifGranted = load('notifGranted',false);
+
+// ── DATE UTILS ──
+function today(){
+  const n=new Date();
+  return `${n.getFullYear()}-${String(n.getMonth()+1).padStart(2,'0')}-${String(n.getDate()).padStart(2,'0')}`;
+}
+function formatDate(ds){
+  const d=new Date(ds);
+  const days=['일','월','화','수','목','금','토'];
+  return `${d.getMonth()+1}/${d.getDate()} (${days[d.getDay()]})`;
+}
+function getDayNum(ds){
+  const t=new Date(ds);
+  const diff=Math.round((t-START_DATE)/(1000*60*60*24));
+  return diff+1;
+}
+function getCurrentHour(){return new Date().getHours();}
+function isCurrentBlock(timeStr){
+  const h=getCurrentHour();
+  const m=timeStr.match(/(\d+):\d+~(\d+):\d+/);
+  if(!m)return false;
+  return h>=parseInt(m[1])&&h<parseInt(m[2]);
+}
+function isDayDone(dt){
+  const day=PLAN.find(d=>d.dt===dt);
+  if(!day)return false;
+  return day.blocks.every((_,i)=>done[dt+'_'+i]);
+}
+function getDayProgress(dt){
+  const day=PLAN.find(d=>d.dt===dt);
+  if(!day)return 0;
+  const c=day.blocks.filter((_,i)=>done[dt+'_'+i]).length;
+  return Math.round(c/day.blocks.length*100);
+}
+
+// ── NOTIFICATIONS ──
+async function requestNotifPermission(){
+  if(!('Notification' in window)){
+    alert('이 브라우저는 알림을 지원하지 않습니다.\n사파리에서 열고 홈 화면에 추가해 주세요.');
+    return;
+  }
+  const perm = await Notification.requestPermission();
+  if(perm==='granted'){
+    notifGranted=true;
+    save('notifGranted',true);
+    scheduleNotifications();
+    document.getElementById('notif-dot').style.display='none';
+    alert('✅ 알림이 설정되었습니다!\n매일 설정된 시간에 알림을 받게 됩니다.');
+    closeNotif();
+  } else {
+    alert('알림 권한이 거부되었습니다.\n설정 > Safari > 알림에서 허용해 주세요.');
+  }
+}
+function scheduleNotifications(){
+  if(!notifGranted||!('Notification' in window))return;
+  const td=today();
+  const day=PLAN.find(d=>d.dt===td);
+  if(!day)return;
+  const h=getCurrentHour();
+  const sched=[
+    {key:'morning',hour:6,msg:'☀️ 좋은 아침! 오늘의 일과를 시작하세요. kontan.co.id 뉴스 확인!'},
+    {key:'market',hour:9,msg:'📈 IDX 장 시작! Hero HTS 켜고 오늘의 매매를 시작하세요.'},
+    {key:'ai',hour:13,msg:'🤖 AI 공부 시간! LM Studio Gemma4 또는 Antigravity를 실행하세요.'},
+    {key:'close',hour:15,msg:'📋 장 마감! 오늘 매매 일지를 Obsidian에 기록하세요.'},
+    {key:'build',hour:15,msg:'🏗️ 건축 조사 시간! 오늘의 건축 투자 조사를 진행하세요.'},
+    {key:'evening',hour:20,msg:'🌙 저녁 복습! Obsidian을 열고 오늘 배운 것을 정리하세요.'}
+  ];
+  sched.forEach(s=>{
+    if(notifSettings[s.key]&&s.hour>h){
+      const delay=(s.hour-h)*3600*1000;
+      setTimeout(()=>{
+        if(Notification.permission==='granted'){
+          new Notification('SHU 마스터 플랜',{body:s.msg,icon:'data:image/png;base64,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',badge:'data:image/png;base64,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'});
+        }
+      },delay);
+    }
+  });
+}
+function toggleNotif(key){
+  notifSettings[key]=!notifSettings[key];
+  const el=document.getElementById('tog-'+key);
+  el.classList.toggle('on',notifSettings[key]);
+  save('notif',notifSettings);
+}
+function openNotif(){document.getElementById('notif-panel').classList.add('open');}
+function closeNotif(e){if(!e||e.target===document.getElementById('notif-panel'))document.getElementById('notif-panel').classList.remove('open');}
+
+// ── VIEWS ──
+let currentView='today';
+function showView(v){
+  currentView=v;
+  document.querySelectorAll('.tab').forEach(t=>t.classList.remove('t-today','t-m1','t-m2','t-m3'));
+  document.querySelectorAll('.nav-item').forEach(n=>n.classList.remove('active'));
+  const tabs=document.getElementById('tab-row').children;
+  const navs=document.getElementById('bottom-nav').children;
+  const views=['today','m1','m2','m3','stats'];
+  const tclasses=['t-today','t-m1','t-m2','t-m3',''];
+  const vi=views.indexOf(v);
+  if(vi>=0&&tabs[vi])tabs[vi].classList.add(tclasses[vi]||'');
+  const navMap={'today':0,'calendar':1,'stats':2,'settings':3};
+  if(navMap[v]!==undefined)navs[navMap[v]].classList.add('active');
+  renderView(v);
+}
+function renderView(v){
+  const c=document.getElementById('content');
+  const ht=document.getElementById('header-title');
+  const hs=document.getElementById('header-sub');
+  if(v==='today'){
+    ht.textContent='오늘의 플랜';
+    const td=today();
+    const day=PLAN.find(d=>d.dt===td);
+    hs.textContent=day?`Day ${getDayNum(td)} — ${formatDate(td)}`:'플랜 범위 외';
+    c.innerHTML=renderToday(td,day);
+  } else if(v==='m1'||v==='m2'||v==='m3'){
+    const mn={'m1':1,'m2':2,'m3':3}[v];
+    const ml=['','Month 1 — 기초 구축','Month 2 — 실전 심화','Month 3 — 고도화 완성'][mn];
+    ht.textContent=ml;
+    hs.textContent=['','5/19~6/13','6/16~7/11','7/21~8/16'][mn];
+    c.innerHTML=renderMonth(mn);
+  } else if(v==='stats'){
+    ht.textContent='진행 통계';
+    hs.textContent='90일 달성 현황';
+    c.innerHTML=renderStats();
+  } else if(v==='calendar'){
+    ht.textContent='전체 일정';
+    hs.textContent='날짜별 보기';
+    c.innerHTML=renderCalendar();
+  } else if(v==='settings'){
+    ht.textContent='설정';
+    hs.textContent='앱 & 알림 설정';
+    c.innerHTML=renderSettings();
+  }
+  if(notifGranted)scheduleNotifications();
+}
+function renderToday(td,day){
+  if(!day){
+    const upcoming=PLAN.filter(d=>d.dt>td).sort((a,b)=>a.dt.localeCompare(b.dt))[0];
+    if(!upcoming)return '<div style="padding:40px 20px;text-align:center;color:var(--muted)">🎉 90일 완주! 정말 수고하셨습니다!</div>';
+    const daysLeft=Math.ceil((new Date(upcoming.dt)-new Date(td))/(1000*60*60*24));
+    return `<div style="padding:40px 20px;text-align:center;color:var(--muted)">오늘은 플랜에 포함되지 않는 날입니다.<br><br>다음 플랜일: ${formatDate(upcoming.dt)}<br>(${daysLeft}일 후)</div>`;
+  }
+  const prog=getDayProgress(td);
+  const tagMap={s:'tag-s',p:'tag-p',a:'tag-a'};
+  let h=`<div class="today-banner">
+    <div class="today-date">Day ${getDayNum(td)} · ${formatDate(td)}</div>
+    <div class="today-theme">${day.lb}</div>
+    <div class="today-progress">
+      <div class="prog-bar"><div class="prog-fill" style="width:${prog}%;background:${prog===100?'var(--stock)':'var(--ai)'}"></div></div>
+      <div class="prog-text">${prog}% 완료</div>
+    </div>
+    <div class="tag-row">
+      ${day.tags.map(t=>`<span class="tag ${tagMap[t]||''}">${t==='s'?'주식':t==='p'?'건축':'AI'}</span>`).join('')}
+    </div>
+  </div>`;
+  h+=`<div class="section-label">시간별 할 일</div>`;
+  day.blocks.forEach((b,i)=>{
+    const key=td+'_'+i;
+    const isDone=done[key];
+    const isCurrent=isCurrentBlock(b.t);
+    const colMap={s:'badge-s',p:'badge-p',a:'badge-a',r:'badge-r'};
+    h+=`<div class="tblock${isDone?' done':''}${isCurrent&&!isDone?' current':''}" id="tb_${i}">
+      <div class="tblock-head" onclick="toggleBlock(${i},'${td}')">
+        <div class="tblock-check">${isDone?'✓':isCurrent?'▶':''}</div>
+        <div class="tblock-left">
+          <div class="tblock-time">${b.t}</div>
+          <div class="tblock-title">${b.ti}</div>
+        </div>
+        <div class="tblock-badge"><div class="badge ${colMap[b.c]||'badge-r'}${isCurrent&&!isDone?' current-pulse':''}"></div></div>
+      </div>
+      <div class="tblock-body" id="tbb_${i}">
+        <div class="tblock-detail">${b.d}</div>
+        <button class="complete-btn${isDone?' done-btn':''}" onclick="markDone(${i},'${td}',event)">
+          ${isDone?'✓ 완료됨':'완료 체크'}
+        </button>
+      </div>
+    </div>`;
+  });
+  return h;
+}
+function toggleBlock(i,td){
+  const body=document.getElementById('tbb_'+i);
+  if(body)body.classList.toggle('open');
+}
+function markDone(i,td,e){
+  e.stopPropagation();
+  const key=td+'_'+i;
+  done[key]=!done[key];
+  save('done',done);
+  showView('today');
+}
+function renderMonth(mn){
+  const days=PLAN.filter(d=>d.m===mn);
+  const weeks=[...new Set(days.map(d=>d.w))].sort((a,b)=>a-b);
+  const wlabels={1:'Week 1',2:'Week 2',3:'Week 3',4:'Week 4',5:'Week 5',6:'Week 6',7:'Week 7',8:'Week 8',9:'Week 9',10:'Week 10',11:'Week 11',12:'Week 12'};
+  const wdates={1:'5/19~5/23',2:'5/26~5/30',3:'6/2~6/6',4:'6/9~6/13',5:'6/16~6/20',6:'6/23~6/27',7:'6/30~7/4',8:'7/7~7/11',9:'7/21~7/25',10:'7/28~8/1',11:'8/4~8/11',12:'8/16'};
+  let activeW=weeks[0];
+  const td=today();
+  const todayDay=PLAN.find(d=>d.dt===td);
+  if(todayDay&&todayDay.m===mn)activeW=todayDay.w;
+  let h=`<div class="week-nav">`;
+  weeks.forEach(w=>{h+=`<button class="wbtn${w===activeW?' on':''}" onclick="switchWeek(${w},${mn})">${wlabels[w]}</button>`;});
+  h+=`</div><div id="week-content">`;
+  h+=renderWeekContent(mn,activeW,wlabels,wdates,td);
+  h+=`</div>`;
+  return h;
+}
+function switchWeek(w,mn){
+  const wlabels={1:'Week 1',2:'Week 2',3:'Week 3',4:'Week 4',5:'Week 5',6:'Week 6',7:'Week 7',8:'Week 8',9:'Week 9',10:'Week 10',11:'Week 11',12:'Week 12'};
+  const wdates={1:'5/19~5/23',2:'5/26~5/30',3:'6/2~6/6',4:'6/9~6/13',5:'6/16~6/20',6:'6/23~6/27',7:'6/30~7/4',8:'7/7~7/11',9:'7/21~7/25',10:'7/28~8/1',11:'8/4~8/11',12:'8/16'};
+  const td=today();
+  document.querySelectorAll('.wbtn').forEach(b=>{b.classList.remove('on');if(b.textContent===wlabels[w])b.classList.add('on');});
+  document.getElementById('week-content').innerHTML=renderWeekContent(mn,w,wlabels,wdates,td);
+}
+function renderWeekContent(mn,w,wlabels,wdates,td){
+  const days=PLAN.filter(d=>d.m===mn&&d.w===w);
+  const tagNames={s:'주식',p:'건축',a:'AI'};
+  const tagCols={s:'badge-s',p:'badge-p',a:'badge-a'};
+  let h=`<div class="wsumm" style="margin-bottom:10px;font-size:12px;color:var(--muted)">${wlabels[w]} · ${wdates[w]||''}</div>`;
+  days.forEach(day=>{
+    const isToday=day.dt===td;
+    const prog=getDayProgress(day.dt);
+    h+=`<div class="day-card${isToday?' current':''}">
+      <div class="day-head" onclick="toggleDayCard('dc_${day.dt}')">
+        <div class="day-num" style="color:${isToday?'var(--stock)':'var(--text)'}">${formatDate(day.dt)}</div>
+        <div class="day-lbl">${day.lb}</div>
+        <div class="day-tags">
+          ${isToday?'<div class="today-dot"></div>':''}
+          ${day.tags.map(t=>`<div class="dtag ${tagCols[t]||''}"></div>`).join('')}
+        </div>
+      </div>
+      <div class="day-body${isToday?' open':''}" id="dc_${day.dt}">
+        <div style="padding:6px 14px 4px;display:flex;align-items:center;gap:8px">
+          <div class="prog-bar" style="height:3px"><div class="prog-fill" style="width:${prog}%;background:var(--stock)"></div></div>
+          <div style="font-size:10px;color:var(--muted)">${prog}%</div>
+        </div>
+        ${day.blocks.map(b=>{
+          const colMap={s:'var(--stock)',p:'var(--prop)',a:'var(--ai)',r:'var(--muted)'};
+          return `<div class="mini-block">
+            <div class="mini-time" style="border-left:2px solid ${colMap[b.c]||'var(--muted)'};padding-left:8px">${b.t}</div>
+            <div>
+              <div class="mini-title">${b.ti}</div>
+              <div class="mini-detail">${b.d}</div>
+            </div>
+          </div>`;
+        }).join('')}
+      </div>
+    </div>`;
+  });
+  return h;
+}
+function toggleDayCard(id){const el=document.getElementById(id);if(el)el.classList.toggle('open');}
+function renderStats(){
+  const totalDays=PLAN.length;
+  const completedDays=PLAN.filter(d=>isDayDone(d.dt)).length;
+  const td=today();
+  const elapsed=PLAN.filter(d=>d.dt<=td).length;
+  const totalBlocks=PLAN.reduce((s,d)=>s+d.blocks.length,0);
+  const doneBlocks=Object.keys(done).filter(k=>done[k]).length;
+  const pct=Math.round(completedDays/totalDays*100);
+  const streak=getStreak();
+  let h=`<div class="stats-grid">
+    <div class="stat-card"><div class="stat-label">전체 진행률</div><div class="stat-val" style="color:var(--stock)">${pct}%</div><div class="stat-sub">${completedDays}/${totalDays}일 완료</div></div>
+    <div class="stat-card"><div class="stat-label">완료한 할 일</div><div class="stat-val" style="color:var(--ai)">${doneBlocks}</div><div class="stat-sub">총 ${totalBlocks}개 중</div></div>
+    <div class="stat-card"><div class="stat-label">연속 달성일</div><div class="stat-val" style="color:var(--prop)">${streak}</div><div class="stat-sub">일 연속</div></div>
+    <div class="stat-card"><div class="stat-label">경과 플랜일</div><div class="stat-val">${elapsed}</div><div class="stat-sub">/ ${totalDays}일</div></div>
+  </div>`;
+  h+=`<div class="section-label">최근 14일 달성</div>`;
+  h+=`<div class="streak-bar">`;
+  const last14=PLAN.filter(d=>d.dt<=td).slice(-14);
+  last14.forEach(d=>{h+=`<div class="streak-dot${isDayDone(d.dt)?' done':''}"></div>`;});
+  h+=`</div>`;
+  h+=`<div class="section-label">월별 진행</div>`;
+  [1,2,3].forEach(m=>{
+    const mdays=PLAN.filter(d=>d.m===m);
+    const mdone=mdays.filter(d=>isDayDone(d.dt)).length;
+    const mp=Math.round(mdone/mdays.length*100);
+    const mname=['','Month 1 기초','Month 2 실전','Month 3 고도화'][m];
+    const col=['','var(--stock)','var(--ai)','var(--prop)'][m];
+    h+=`<div style="margin-bottom:12px">
+      <div style="display:flex;justify-content:space-between;font-size:12px;margin-bottom:5px">
+        <span style="color:var(--text)">${mname}</span>
+        <span style="color:var(--muted)">${mdone}/${mdays.length}일</span>
+      </div>
+      <div class="prog-bar" style="height:6px"><div class="prog-fill" style="width:${mp}%;background:${col}"></div></div>
+    </div>`;
+  });
+  return h;
+}
+function getStreak(){
+  const td=today();
+  let streak=0;
+  const pastDays=PLAN.filter(d=>d.dt<=td).reverse();
+  for(const d of pastDays){if(isDayDone(d.dt))streak++;else break;}
+  return streak;
+}
+function renderCalendar(){
+  const td=today();
+  let h='';
+  [1,2,3].forEach(mn=>{
+    const mname=['','Month 1 (5/19~6/13)','Month 2 (6/16~7/11)','Month 3 (7/21~8/16)'][mn];
+    const col=['','var(--stock)','var(--ai)','var(--prop)'][mn];
+    h+=`<div class="section-label" style="color:${col}">${mname}</div>`;
+    PLAN.filter(d=>d.m===mn).forEach(day=>{
+      const isToday=day.dt===td;
+      const prog=getDayProgress(day.dt);
+      const past=day.dt<td;
+      h+=`<div class="day-card" style="opacity:${past&&!isDayDone(day.dt)?0.6:1}">
+        <div class="day-head" onclick="toggleDayCard('cal_${day.dt}')">
+          <div class="day-num" style="color:${isToday?'var(--stock)':isDayDone(day.dt)?'var(--muted)':'var(--text)'}">${isToday?'📍 ':isDayDone(day.dt)?'✓ ':''}${formatDate(day.dt)}</div>
+          <div class="day-lbl">${day.lb}</div>
+          <div class="day-tags">${day.tags.map(t=>`<div class="dtag ${{s:'badge-s',p:'badge-p',a:'badge-a'}[t]||''}"></div>`).join('')}</div>
+        </div>
+        <div class="day-body" id="cal_${day.dt}">
+          ${day.blocks.map(b=>`<div class="mini-block"><div class="mini-time">${b.t}</div><div><div class="mini-title">${b.ti}</div></div></div>`).join('')}
+        </div>
+      </div>`;
+    });
+  });
+  return h;
+}
+function renderSettings(){
+  const installed=[
+    {n:'Kiwoom Hero HTS',d:'IDX 주식 거래 플랫폼',ok:true},
+    {n:'LM Studio + Gemma4',d:'로컬 AI 모델 실행',ok:true},
+    {n:'Obsidian',d:'지식 베이스 & 노트',ok:true},
+    {n:'Ollama',d:'AI 모델 CLI 실행',ok:true},
+    {n:'Antigravity',d:'바이브코딩 플랫폼',ok:true},
+  ];
+  let h=`<div id="install-banner" style="display:block">
+    <div class="install-title">📱 아이폰에 앱으로 설치하는 방법</div>
+    <div class="install-steps">1. Safari 하단 공유 버튼(□↑) 탭<br>2. "홈 화면에 추가" 선택<br>3. "추가" 탭 → 앱 아이콘 생성<br>4. 홈 화면에서 SHU 플랜 앱 실행<br>5. 🔔 아이콘 탭 → 알림 권한 허용</div>
+  </div>`;
+  h+=`<div class="section-label">설치된 도구</div>`;
+  installed.forEach(it=>{
+    h+=`<div style="display:flex;align-items:center;gap:12px;padding:12px 0;border-bottom:0.5px solid var(--border)">
+      <div style="width:28px;height:28px;border-radius:8px;background:var(--stock-bg);display:flex;align-items:center;justify-content:center;font-size:14px">${it.ok?'✅':'⬜'}</div>
+      <div><div style="font-size:14px;font-weight:500">${it.n}</div><div style="font-size:12px;color:var(--muted)">${it.d}</div></div>
+    </div>`;
+  });
+  h+=`<div class="section-label">알림 설정</div>`;
+  h+=`<button class="enable-btn" onclick="openNotif()">🔔 알림 설정 열기</button>`;
+  h+=`<div style="margin-top:20px;padding:14px;background:var(--bg2);border-radius:14px;font-size:12px;color:var(--muted);line-height:1.8">
+    <b style="color:var(--text)">알림이 안 오면:</b><br>
+    아이폰 설정 → 알림 → Safari → 허용<br>
+    또는 이 앱을 홈 화면에 추가 후 사용
+  </div>`;
+  const btnStyle='width:100%;padding:12px;border-radius:12px;font-size:14px;font-weight:500;cursor:pointer;margin-top:8px;';
+  h+=`<button onclick="if(confirm('모든 완료 기록을 초기화할까요?')){localStorage.clear();location.reload();}" style="${btnStyle}background:var(--bg3);color:var(--muted);border:0.5px solid var(--border)">🗑️ 데이터 초기화</button>`;
+  return h;
+}
+
+// ── INIT ──
+window.addEventListener('load',()=>{
+  setTimeout(()=>{
+    document.getElementById('splash').style.opacity='0';
+    setTimeout(()=>{
+      document.getElementById('splash').style.display='none';
+      document.getElementById('app').style.display='flex';
+      showView('today');
+      if(!notifGranted)document.getElementById('notif-dot').style.display='block';
+      if(notifGranted)scheduleNotifications();
+    },500);
+  },1800);
+});
+</script>
+<script>
+if('serviceWorker' in navigator) {
+  const swCode = `const CACHE = 'shu-plan-v1';
+const ASSETS = ['/', '/index.html', '/manifest.json'];
+
+self.addEventListener('install', e => {
+  e.waitUntil(
+    caches.open(CACHE).then(c => c.addAll(ASSETS)).then(() => self.skipWaiting())
+  );
+});
+
+self.addEventListener('activate', e => {
+  e.waitUntil(
+    caches.keys().then(keys =>
+      Promise.all(keys.filter(k => k !== CACHE).map(k => caches.delete(k)))
+    ).then(() => self.clients.claim())
+  );
+});
+
+self.addEventListener('fetch', e => {
+  e.respondWith(
+    caches.match(e.request).then(r => r || fetch(e.request).catch(() => caches.match('/index.html')))
+  );
+});
+
+self.addEventListener('push', e => {
+  const data = e.data ? e.data.json() : { title: 'SHU 플랜', body: '오늘의 할 일을 확인하세요!' };
+  e.waitUntil(
+    self.registration.showNotification(data.title || 'SHU 마스터 플랜', {
+      body: data.body || '오늘의 플랜을 확인하세요.',
+      icon: 'data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAMAAAADACAYAAABS3GwHAAAL+0lEQVR4nO2de4xdRR3HP213ubBQqzwkFAQV0khEqgWpoEGNEonaKGrUP0AR4iPG+ErQxFdiNP4BQf8zikYgVBI1PhMlGg2gEeQh8ggCVUAQCypFCa+updQ/fufC3bv37p67d87Mb2a+n+Sk3d27c2Znfp+ZOefMzFm1bt2BexCiUlanzoAQKZEAomokgKgaCSCqRgKIqpEAomokgKgaCSCqRgKIqpEAomokgKgaCSCqRgKIqpEAomokgKgaCSCqRgKIqpEAomokgKgaCSCqRgKIqpEAomokgKiamdQZ6Jpeby51FrJnfv7x1FnojOIEUMCHZ7hMSxKiCAEU9HEZLO/cZchaAAV+evp1kKsIWQqgwPdHriJkJYAC3z+5iZCFAAr8/MhFBPfPART8eeO9/lz3AN4LTyzmnA9su2b4e+ddsGGz157AZQ/Q680p+DNkVPD3v++1Tt0J4LGQxPKMC/7hn3urX1cCeCsc0Y7lgn/4c57q2Y0AngpFtKdt8A9/3kt9uxDAS2GIuHiod9d3gUqhd8npR6z0d+fP2HpPyLyIhSQXwEMrEIppAn3SNEsRo9ebS/qwLKkAJQR/F0E/6XlzlyGlBKtSvSg75+BPFfRtSCHDJBfC512wYfO4n6WQQAK0xHPQjyOmDG0kWCr4oSIBcgr+HAN/mFgiLCXBcsHfJ7YEEmAMJQT+MDFEGDcXqO3vFy+A9+AvMfCH8X7RHFMCCdBQQ+AP41WEmAJEfRKs4PeF1787ZpxE7QG8CeA1AFLgrTeI1QtE6wEU/L7xVh6x4sXFZLjYeKtsL9RYLtGGQB56gBoreKV4GBLFGAZF6QEU/PnhobxixE0VQyAPlZkjNZRb8QLUUIldUnr5FS1A6ZUXi5LLsXMBUo3/S660FCRb99Bx/BTZAyj4u6HEci1OgBIryROllW9RApRWOV4pqZyLEkCISSlGgJJapRwopbyLEKCUysiNEso9ewFKqIScyb38sxdAiGnIWoDcW59SyLkeshUg50IvkVzrI1sBhAhB5wtiupjL4by1mQGOATY0x+HAQcCBwFqgB+zVfHZnczwx8O9DwAPA/c3R//89wHysP2KldLGQpsuFMcl3hy6E9cCbgdcAm4B9Wv7efs3Rht2YBHcMHLcDfwOeap9VMUh2PYCj1n81cApwNnACsCpRPh4D/ghc1xw3Yj1JMkL3AuoB/PFa4PPAkakzAuwLnNwcAE8CtwBfB36VKlO5kNVFsIPWf3/gW8BF+Aj+UcwALwOOTZUBB/XUGvUA7dmEtaqHpM6ICEc2PUDiVuVk4FIU/K3JpRdQD7A8m4HvALOpMyLCk00PkIjDgG+g4C+WLARI1J2uAs7HLnzFCshhGJSFAIl4J/CK1JkQ3SIBRjMDfDx1JkT3uBcgUTf6Nmx6g5gS78Mg3QUazTsCp/cgcBU2ZeFe4O/Af3hmMhzA3sAcNmnuIOwC/IXAUdjkugMD50kgAUZxMDa3JwRXY3eRrmjx2Ueb419jfr4e2Aic1BxHBchf9bgWIFH3eSLTT2x7EvgycOH02Xma7c1xWfP1emwy3ilYnt3WZe+S04/w8L6BUbgttIQcHyCN8wgb/KPYDlzcHAcAW4DTgJd2fN6ikACLOXrK378b+GaIjEzADmyC3kVY/k/HhlNiGSTAYp435e//BIj67uUhbgM+m/D8WeH+Nmhk1gDPnTKNO0NkRMRBAixkH6a/AH44REZEHNwKkOgO0N4B0pi2BykSrw/E3AqQiBBj91cHSENEQgIsZOfyH1mWNwEvCZCOiIAEWMhjTL/3zhrsGcAx02dHdI0EWMz2AGkcBPwU+CLT31YVHSIBFrMtUDozwJnAb4HvAu/BJrgJR+hB2GJuBN4QML3VwKua40vYNofXA39qznUrYa49xAqQAIu5Avh0h+kfgs3b2dJ8/STwF+CmgeOO5vuiYyTAYv6M7cEZ6771DDZ/52jg3c335oGbgRuw3uIqNLenE3QNMJqtic/fA14OfBDbie4m4EfAh4Hnp8tWeUiA0VyKbVPuhRngOGxodiXwC+yiem3KTJWABBjNo8BXU2diCV6MXVBfC3wOW8UmVoAEGM9W4HepM7EMc8D7sVutn6D9ewlEgwQYzx7gY9gLKLyzN7aNy2VoRdhESICl2QGcAdyXOiMteQHwQ2xTL9ECtwI4WkR9L7ZP0M2pM9KSGWxN8lmpMzKIo/pcgFsBnPFPTIJvk8/7uL4AvDF1JrwjAdqzC7vz8lZsGoN3VgHnAoemzohnJMDk3IRJcDa205tn1mI9gRiDBFg5v8aGRVuw2Z7/TZqb8ZyK7gyNRQJMz83AZ7ANtd4LXIK/u0bvS50Br7h/T7DXxdQtOBTbY/T45thAugZnHusFunvh7lInn/IOkN4TnCf/AH7cHGDj8U2YDMdhAblvpLz0sPUIem/wEBIgHo9gE9mubL5eA7wI6yVeie343KUQJyABFuF+CARZD4MmYRZrpU/D7t+HfjHfH4B3BU5zWUI8AOtyCKSLYD/sAi4HPoptd34xYR+6HR4wrWKQAD75N3b//kzgf4HSPBgbdokBshDA6zySCFxJuJ2e1xB5unQO9ZaFAJXzA8Jt1RJi79OikAD+2QP8MmBaYoBsBMihO+2QUO8ciLb/UC71lY0AlfNYoHSeCJROMWQlQKRW5Szgk8C6COdqS4hF7w8SaS1DLq0/ZCZAJNZha4GvAs7BxwuqNwVIw9sEPRdkJ0DE1mU/4CPYE9SvkW678wMIs7IrSrnl1PpDhgIkYBab9/9z4GfYIvlYw6PVmHwhbl/eGCCN4shSgIStzEbsDfDXY+8CPg14VkfnWoutQQ71yqUbAqUzltxaf9Bs0JWyF7bS6lRsF+frsGuGa7D1wtNMX5jDNsn9EOF2fNsB3BIoraLIVoD5M7be42SW6Aw2ee3E5utdwF+xF1bfjq0LuB94AFuQ8gQmSA8L9nXYfj5HYVOiT2x+FpLLgN2B01xAjq0/ZCwAuJJgkFme2e7cC9/vMvFcgx8yvQYQE3E1tpOFGEH2AuTc+kRgD3B+lyfIvfyzFwDyr4QO+R52gd4JJZR7EQJAGZURmLuwW7adUEp5FyOAWMDD2M51j6TOiHeKEqCUVmlKdmCL3+/q6gQllXNRAkBZlbMCbgPe3vzbCaWVb3ECwNSVdAH2uqHLyeddvbuBC4G3AHd3dZLSgh8i7AsEYfYGWtF5p39I9hzgdcDrgZOJt5PbJFwOfIVw64ZHkir4u9wTCAoXAIJuqjWLvbv3JGwnt2NJ9yT9EWxm6kV0HPiQtuWXACHO3810iTlMgo3NcTT2dvku9t55Cgv0a4HfAL/H5hx1TuphjwQIlYc4c4ZmgSOxyW2HAeuBQ4D9gWdjE9/2bT43i12D7WqOndjtyx3Y8sX7sPH8ncCtJLilmTr4oRABoCoJiqCG4IfKBOgjEcbjIfD7xBCgyNugy+Gpkj1RY7lE6wGgXS+w7dz9rxn+3oZPPbS5k/yoJ3gab8Efo/UHZwKMCv4+XUkAdYvgLfD7xBIg6hBoqT9qqeBv8/Np8BoEXeP1744V/BC5B4DRvcAkwd1lTwB19AZeA79P0QLAQglW0rJ3LQGUKYL3wIe4wQ+ZL4rvkn6wlCBCDoGfiiQCzM8/7uq5wFLkLEJugR+79Qf1AK0ZDCbPMuQW9KlJJkBOvcAw3mQoIehTtP6Q6CJ4kF5vztVdoGmIKUMJQd8nVfCDAwGgvQSeg38pphGjpEAfRcrgB0cCQLonwSIdqQVwMRmuXwjjglzBXyapgx+c9AB9cr0oFpPjIfjBSQ/Qx0uhiG7xVM+uBABfhSPC461+XT4I6xeShkTl4C3w+7jrAQbxWmhiMjzXo2sBwHfhieXxXn8uh0DDaEiUH94Dv08WAvSRCP7JJfD7ZCVAH4ngj9wCv0+WAvSRCOnJNfD7ZC1An8FKkAzdk3vQD1KEAIMMV46EmJ6SAn6Y4gQYpuTKE9Pj/jmAEF0iAUTVSABRNRJAVI0EEFUjAUTVSABRNRJAVI0EEFUjAUTVSABRNRJAVI0EEFUjAUTVSABRNRJAVI0EEFUjAUTVSABRNRJAVI0EEFUjAUTV/B+VbFd4nJyuzwAAAABJRU5ErkJggg==',
+      badge: 'data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAMAAAADACAYAAABS3GwHAAAL+0lEQVR4nO2de4xdRR3HP213ubBQqzwkFAQV0khEqgWpoEGNEonaKGrUP0AR4iPG+ErQxFdiNP4BQf8zikYgVBI1PhMlGg2gEeQh8ggCVUAQCypFCa+updQ/fufC3bv37p67d87Mb2a+n+Sk3d27c2Znfp+ZOefMzFm1bt2BexCiUlanzoAQKZEAomokgKgaCSCqRgKIqpEAomokgKgaCSCqRgKIqpEAomokgKgaCSCqRgKIqpEAomokgKgaCSCqRgKIqpEAomokgKgaCSCqRgKIqpEAomokgKiamdQZ6Jpeby51FrJnfv7x1FnojOIEUMCHZ7hMSxKiCAEU9HEZLO/cZchaAAV+evp1kKsIWQqgwPdHriJkJYAC3z+5iZCFAAr8/MhFBPfPART8eeO9/lz3AN4LTyzmnA9su2b4e+ddsGGz157AZQ/Q680p+DNkVPD3v++1Tt0J4LGQxPKMC/7hn3urX1cCeCsc0Y7lgn/4c57q2Y0AngpFtKdt8A9/3kt9uxDAS2GIuHiod9d3gUqhd8npR6z0d+fP2HpPyLyIhSQXwEMrEIppAn3SNEsRo9ebS/qwLKkAJQR/F0E/6XlzlyGlBKtSvSg75+BPFfRtSCHDJBfC512wYfO4n6WQQAK0xHPQjyOmDG0kWCr4oSIBcgr+HAN/mFgiLCXBcsHfJ7YEEmAMJQT+MDFEGDcXqO3vFy+A9+AvMfCH8X7RHFMCCdBQQ+AP41WEmAJEfRKs4PeF1787ZpxE7QG8CeA1AFLgrTeI1QtE6wEU/L7xVh6x4sXFZLjYeKtsL9RYLtGGQB56gBoreKV4GBLFGAZF6QEU/PnhobxixE0VQyAPlZkjNZRb8QLUUIldUnr5FS1A6ZUXi5LLsXMBUo3/S660FCRb99Bx/BTZAyj4u6HEci1OgBIryROllW9RApRWOV4pqZyLEkCISSlGgJJapRwopbyLEKCUysiNEso9ewFKqIScyb38sxdAiGnIWoDcW59SyLkeshUg50IvkVzrI1sBhAhB5wtiupjL4by1mQGOATY0x+HAQcCBwFqgB+zVfHZnczwx8O9DwAPA/c3R//89wHysP2KldLGQpsuFMcl3hy6E9cCbgdcAm4B9Wv7efs3Rht2YBHcMHLcDfwOeap9VMUh2PYCj1n81cApwNnACsCpRPh4D/ghc1xw3Yj1JMkL3AuoB/PFa4PPAkakzAuwLnNwcAE8CtwBfB36VKlO5kNVFsIPWf3/gW8BF+Aj+UcwALwOOTZUBB/XUGvUA7dmEtaqHpM6ICEc2PUDiVuVk4FIU/K3JpRdQD7A8m4HvALOpMyLCk00PkIjDgG+g4C+WLARI1J2uAs7HLnzFCshhGJSFAIl4J/CK1JkQ3SIBRjMDfDx1JkT3uBcgUTf6Nmx6g5gS78Mg3QUazTsCp/cgcBU2ZeFe4O/Af3hmMhzA3sAcNmnuIOwC/IXAUdjkugMD50kgAUZxMDa3JwRXY3eRrmjx2Ueb419jfr4e2Aic1BxHBchf9bgWIFH3eSLTT2x7EvgycOH02Xma7c1xWfP1emwy3ilYnt3WZe+S04/w8L6BUbgttIQcHyCN8wgb/KPYDlzcHAcAW4DTgJd2fN6ikACLOXrK378b+GaIjEzADmyC3kVY/k/HhlNiGSTAYp435e//BIj67uUhbgM+m/D8WeH+Nmhk1gDPnTKNO0NkRMRBAixkH6a/AH44REZEHNwKkOgO0N4B0pi2BykSrw/E3AqQiBBj91cHSENEQgIsZOfyH1mWNwEvCZCOiIAEWMhjTL/3zhrsGcAx02dHdI0EWMz2AGkcBPwU+CLT31YVHSIBFrMtUDozwJnAb4HvAu/BJrgJR+hB2GJuBN4QML3VwKua40vYNofXA39qznUrYa49xAqQAIu5Avh0h+kfgs3b2dJ8/STwF+CmgeOO5vuiYyTAYv6M7cEZ6771DDZ/52jg3c335oGbgRuw3uIqNLenE3QNMJqtic/fA14OfBDbie4m4EfAh4Hnp8tWeUiA0VyKbVPuhRngOGxodiXwC+yiem3KTJWABBjNo8BXU2diCV6MXVBfC3wOW8UmVoAEGM9W4HepM7EMc8D7sVutn6D9ewlEgwQYzx7gY9gLKLyzN7aNy2VoRdhESICl2QGcAdyXOiMteQHwQ2xTL9ECtwI4WkR9L7ZP0M2pM9KSGWxN8lmpMzKIo/pcgFsBnPFPTIJvk8/7uL4AvDF1JrwjAdqzC7vz8lZsGoN3VgHnAoemzohnJMDk3IRJcDa205tn1mI9gRiDBFg5v8aGRVuw2Z7/TZqb8ZyK7gyNRQJMz83AZ7ANtd4LXIK/u0bvS50Br7h/T7DXxdQtOBTbY/T45thAugZnHusFunvh7lInn/IOkN4TnCf/AH7cHGDj8U2YDMdhAblvpLz0sPUIem/wEBIgHo9gE9mubL5eA7wI6yVeie343KUQJyABFuF+CARZD4MmYRZrpU/D7t+HfjHfH4B3BU5zWUI8AOtyCKSLYD/sAi4HPoptd34xYR+6HR4wrWKQAD75N3b//kzgf4HSPBgbdokBshDA6zySCFxJuJ2e1xB5unQO9ZaFAJXzA8Jt1RJi79OikAD+2QP8MmBaYoBsBMihO+2QUO8ciLb/UC71lY0AlfNYoHSeCJROMWQlQKRW5Szgk8C6COdqS4hF7w8SaS1DLq0/ZCZAJNZha4GvAs7BxwuqNwVIw9sEPRdkJ0DE1mU/4CPYE9SvkW678wMIs7IrSrnl1PpDhgIkYBab9/9z4GfYIvlYw6PVmHwhbl/eGCCN4shSgIStzEbsDfDXY+8CPg14VkfnWoutQQ71yqUbAqUzltxaf9Bs0JWyF7bS6lRsF+frsGuGa7D1wtNMX5jDNsn9EOF2fNsB3BIoraLIVoD5M7be42SW6Aw2ee3E5utdwF+xF1bfjq0LuB94AFuQ8gQmSA8L9nXYfj5HYVOiT2x+FpLLgN2B01xAjq0/ZCwAuJJgkFme2e7cC9/vMvFcgx8yvQYQE3E1tpOFGEH2AuTc+kRgD3B+lyfIvfyzFwDyr4QO+R52gd4JJZR7EQJAGZURmLuwW7adUEp5FyOAWMDD2M51j6TOiHeKEqCUVmlKdmCL3+/q6gQllXNRAkBZlbMCbgPe3vzbCaWVb3ECwNSVdAH2uqHLyeddvbuBC4G3AHd3dZLSgh8i7AsEYfYGWtF5p39I9hzgdcDrgZOJt5PbJFwOfIVw64ZHkir4u9wTCAoXAIJuqjWLvbv3JGwnt2NJ9yT9EWxm6kV0HPiQtuWXACHO3810iTlMgo3NcTT2dvku9t55Cgv0a4HfAL/H5hx1TuphjwQIlYc4c4ZmgSOxyW2HAeuBQ4D9gWdjE9/2bT43i12D7WqOndjtyx3Y8sX7sPH8ncCtJLilmTr4oRABoCoJiqCG4IfKBOgjEcbjIfD7xBCgyNugy+Gpkj1RY7lE6wGgXS+w7dz9rxn+3oZPPbS5k/yoJ3gab8Efo/UHZwKMCv4+XUkAdYvgLfD7xBIg6hBoqT9qqeBv8/Np8BoEXeP1744V/BC5B4DRvcAkwd1lTwB19AZeA79P0QLAQglW0rJ3LQGUKYL3wIe4wQ+ZL4rvkn6wlCBCDoGfiiQCzM8/7uq5wFLkLEJugR+79Qf1AK0ZDCbPMuQW9KlJJkBOvcAw3mQoIehTtP6Q6CJ4kF5vztVdoGmIKUMJQd8nVfCDAwGgvQSeg38pphGjpEAfRcrgB0cCQLonwSIdqQVwMRmuXwjjglzBXyapgx+c9AB9cr0oFpPjIfjBSQ/Qx0uhiG7xVM+uBABfhSPC461+XT4I6xeShkTl4C3w+7jrAQbxWmhiMjzXo2sBwHfhieXxXn8uh0DDaEiUH94Dv08WAvSRCP7JJfD7ZCVAH4ngj9wCv0+WAvSRCOnJNfD7ZC1An8FKkAzdk3vQD1KEAIMMV46EmJ6SAn6Y4gQYpuTKE9Pj/jmAEF0iAUTVSABRNRJAVI0EEFUjAUTVSABRNRJAVI0EEFUjAUTVSABRNRJAVI0EEFUjAUTVSABRNRJAVI0EEFUjAUTVSABRNRJAVI0EEFUjAUTV/B+VbFd4nJyuzwAAAABJRU5ErkJggg==',
+      vibrate: [200, 100, 200],
+      tag: 'shu-plan',
+      renotify: true,
+      actions: [
+        { action: 'open', title: '플랜 열기' },
+        { action: 'dismiss', title: '닫기' }
+      ]
+    })
+  );
+});
+
+self.addEventListener('notificationclick', e => {
+  e.notification.close();
+  if (e.action !== 'dismiss') {
+    e.waitUntil(clients.openWindow('/'));
+  }
+});
+`;
+  const blob = new Blob([swCode], {type: 'application/javascript'});
+  const swUrl = URL.createObjectURL(blob);
+  navigator.serviceWorker.register(swUrl).then(r => console.log('SW ok')).catch(e => console.log('SW err', e));
+}
+</script>
+</body>
+</html>
